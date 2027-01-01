@@ -1,0 +1,5450 @@
+{
+ "generated_at": "2027-01-01T02:20:07.840644+00:00",
+ "definition": "spread_pp = 100/PE - HK 10Y government bond closing reference yield (percentage points). Teacher zones: entry >=7%, exit (sell equities/buy bonds) <=2%.",
+ "latest_official": {
+  "date": "2026-11-30",
+  "pe": 12.82,
+  "earnings_yield_pct": 7.8003,
+  "yield_closing_ref_10y_pct": 3.839,
+  "yield_indicative_10y_pct": 3.85,
+  "yield_date": "2026-11-30",
+  "spread_pp": 3.9613,
+  "hsi_close": 22902.43,
+  "hsi_close_date": "2026-11-30",
+  "distance_to_7pct_entry_pp": 3.0387,
+  "distance_above_2pct_exit_pp": 1.9613,
+  "in_entry_zone": false,
+  "in_exit_zone": false,
+  "pe_source": "https://www.hsi.com.hk/content/dam/wpb/hsil/index_operation/historical_pe/zh_hk/hsi/hsi.xlsx",
+  "pe_title": "MONTH-END WEIGHTED AVERAGE P/E RATIO (times)",
+  "pe_file_note": "(last update on 31 Dec 2026)",
+  "yield_source": "https://www.hkma.gov.hk/media/eng/doc/market-data-and-statistics/monthly-statistical-bulletin/T10040301.xls (HKMA MSB Table 10.4.3.1, benchmark closing reference pricings, 10-year)"
+ },
+ "pending_pe_only_months": [
+  {
+   "date": "2026-12-31",
+   "pe": 12.8,
+   "earnings_yield_pct": 7.8125,
+   "yield_closing_ref_10y_pct": null,
+   "yield_indicative_10y_pct": null,
+   "yield_date": null,
+   "spread_pp": null,
+   "hsi_close": 22723.81,
+   "hsi_close_date": "2026-12-30"
+  }
+ ],
+ "adb_daily_crosscheck": {
+  "date": "2026-12-28",
+  "yield_10y_pct": 3.899,
+  "source": "https://asianbondsonline.adb.org/hongkong/ (ADB AsianBondsOnline, Bloomberg underlying)",
+  "role": "cross-check only; NOT used for 7%/2% threshold triggers; official HKMA monthly remains primary",
+  "hkma_official_yield_pct": 3.839,
+  "hkma_official_date": "2026-11-30",
+  "diff_vs_hkma_pp": 0.06
+ },
+ "hsi_level_latest_yfinance": {
+  "date": "2026-12-30",
+  "close": 22723.81
+ },
+ "december_memo_unofficial": {
+  "label": "MEMO ONLY (unofficial): PE scaled by HSI level change since 2026-11-30 (earnings held constant). Official spread uses last month with both PE and HKMA yield; any newer PE-only month is pending HKMA yield publication and is not an official spread.",
+  "hsi_latest": {
+   "date": "2026-12-30",
+   "close": 22723.81
+  },
+  "pe_scaled": 12.72,
+  "earnings_yield_scaled_pct": 7.8616,
+  "stooq_yield_latest": null,
+  "spread_memo_pp": null
+ },
+ "monthly_merged_series": [
+  {
+   "date": "2019-12-31",
+   "month": "2019-12",
+   "pe": 11.25,
+   "earnings_yield_pct": 8.8889,
+   "yield_closing_ref_10y_pct": 1.792,
+   "yield_indicative_10y_pct": 1.796,
+   "yield_date": "2019-12-31",
+   "yield_programme": "GBP",
+   "spread_pp": 7.0969,
+   "hsi_close": 28189.75,
+   "hsi_close_date": "2019-12-31",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20200106T000000.pdf"
+  },
+  {
+   "date": "2020-01-31",
+   "month": "2020-01",
+   "pe": 10.51,
+   "earnings_yield_pct": 9.5147,
+   "yield_closing_ref_10y_pct": 1.37,
+   "yield_indicative_10y_pct": 1.399,
+   "yield_date": "2020-01-31",
+   "yield_programme": "GBP",
+   "spread_pp": 8.1447,
+   "hsi_close": 26312.63,
+   "hsi_close_date": "2020-01-31",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20200205T000000.pdf"
+  },
+  {
+   "date": "2020-02-29",
+   "month": "2020-02",
+   "pe": 10.86,
+   "earnings_yield_pct": 9.2081,
+   "yield_closing_ref_10y_pct": 1.024,
+   "yield_indicative_10y_pct": 1.038,
+   "yield_date": "2020-02-28",
+   "yield_programme": "GBP",
+   "spread_pp": 8.1841,
+   "hsi_close": 26129.93,
+   "hsi_close_date": "2020-02-28",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20200304T000000.pdf"
+  },
+  {
+   "date": "2020-03-31",
+   "month": "2020-03",
+   "pe": 9.46,
+   "earnings_yield_pct": 10.5708,
+   "yield_closing_ref_10y_pct": 0.72,
+   "yield_indicative_10y_pct": 0.722,
+   "yield_date": "2020-03-31",
+   "yield_programme": "GBP",
+   "spread_pp": 9.8508,
+   "hsi_close": 23603.48,
+   "hsi_close_date": "2020-03-31",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20200403T000000.pdf"
+  },
+  {
+   "date": "2020-04-30",
+   "month": "2020-04",
+   "pe": 9.95,
+   "earnings_yield_pct": 10.0503,
+   "yield_closing_ref_10y_pct": 0.574,
+   "yield_indicative_10y_pct": 0.588,
+   "yield_date": "2020-04-29",
+   "yield_programme": "GBP",
+   "spread_pp": 9.4763,
+   "hsi_close": 24643.59,
+   "hsi_close_date": "2020-04-29",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20200506T000000.pdf"
+  },
+  {
+   "date": "2020-05-31",
+   "month": "2020-05",
+   "pe": 9.27,
+   "earnings_yield_pct": 10.7875,
+   "yield_closing_ref_10y_pct": 0.648,
+   "yield_indicative_10y_pct": 0.651,
+   "yield_date": "2020-05-29",
+   "yield_programme": "GBP",
+   "spread_pp": 10.1395,
+   "hsi_close": 22961.47,
+   "hsi_close_date": "2020-05-29",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20200603T000000.pdf"
+  },
+  {
+   "date": "2020-06-30",
+   "month": "2020-06",
+   "pe": 10.27,
+   "earnings_yield_pct": 9.7371,
+   "yield_closing_ref_10y_pct": 0.621,
+   "yield_indicative_10y_pct": 0.63,
+   "yield_date": "2020-06-30",
+   "yield_programme": "GBP",
+   "spread_pp": 9.1161,
+   "hsi_close": 24427.19,
+   "hsi_close_date": "2020-06-30",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20200703T000000.pdf"
+  },
+  {
+   "date": "2020-07-31",
+   "month": "2020-07",
+   "pe": 10.34,
+   "earnings_yield_pct": 9.6712,
+   "yield_closing_ref_10y_pct": 0.386,
+   "yield_indicative_10y_pct": 0.379,
+   "yield_date": "2020-07-31",
+   "yield_programme": "GBP",
+   "spread_pp": 9.2852,
+   "hsi_close": 24595.35,
+   "hsi_close_date": "2020-07-31",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20200804T000000.pdf"
+  },
+  {
+   "date": "2020-08-31",
+   "month": "2020-08",
+   "pe": 10.62,
+   "earnings_yield_pct": 9.4162,
+   "yield_closing_ref_10y_pct": 0.548,
+   "yield_indicative_10y_pct": 0.544,
+   "yield_date": "2020-08-31",
+   "yield_programme": "GBP",
+   "spread_pp": 8.8682,
+   "hsi_close": 25177.05,
+   "hsi_close_date": "2020-08-31",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20200902T000000.pdf"
+  },
+  {
+   "date": "2020-09-30",
+   "month": "2020-09",
+   "pe": 10.92,
+   "earnings_yield_pct": 9.1575,
+   "yield_closing_ref_10y_pct": 0.435,
+   "yield_indicative_10y_pct": 0.442,
+   "yield_date": "2020-09-30",
+   "yield_programme": "GBP",
+   "spread_pp": 8.7225,
+   "hsi_close": 23459.05,
+   "hsi_close_date": "2020-09-30",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20201006T000000.pdf"
+  },
+  {
+   "date": "2020-10-31",
+   "month": "2020-10",
+   "pe": 11.37,
+   "earnings_yield_pct": 8.7951,
+   "yield_closing_ref_10y_pct": 0.553,
+   "yield_indicative_10y_pct": 0.555,
+   "yield_date": "2020-10-30",
+   "yield_programme": "GBP",
+   "spread_pp": 8.2421,
+   "hsi_close": 24107.42,
+   "hsi_close_date": "2020-10-30",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20201104T000000.pdf"
+  },
+  {
+   "date": "2020-12-31",
+   "month": "2020-12",
+   "pe": 13.96,
+   "earnings_yield_pct": 7.1633,
+   "yield_closing_ref_10y_pct": 0.74,
+   "yield_indicative_10y_pct": 0.749,
+   "yield_date": "2020-12-31",
+   "yield_programme": "GBP",
+   "spread_pp": 6.4233,
+   "hsi_close": 27231.13,
+   "hsi_close_date": "2020-12-31",
+   "pe_source_url": "https://www.hsi.com.hk/static/uploads/contents/en/dl_centre/monthly_roundup/20210105T140100.pdf"
+  },
+  {
+   "date": "2021-01-31",
+   "month": "2021-01",
+   "pe": 14.55,
+   "earnings_yield_pct": 6.8729,
+   "yield_closing_ref_10y_pct": 0.791,
+   "yield_indicative_10y_pct": 0.787,
+   "yield_date": "2021-01-29",
+   "yield_programme": "GBP",
+   "spread_pp": 6.0819,
+   "hsi_close": 28283.71,
+   "hsi_close_date": "2021-01-29",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20210201T000000.pdf"
+  },
+  {
+   "date": "2021-02-28",
+   "month": "2021-02",
+   "pe": 15.55,
+   "earnings_yield_pct": 6.4309,
+   "yield_closing_ref_10y_pct": 1.306,
+   "yield_indicative_10y_pct": 1.296,
+   "yield_date": "2021-02-26",
+   "yield_programme": "GBP",
+   "spread_pp": 5.1249,
+   "hsi_close": 28980.21,
+   "hsi_close_date": "2021-02-26",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20210301T000000.pdf"
+  },
+  {
+   "date": "2021-03-31",
+   "month": "2021-03",
+   "pe": 16.52,
+   "earnings_yield_pct": 6.0533,
+   "yield_closing_ref_10y_pct": 1.405,
+   "yield_indicative_10y_pct": 1.402,
+   "yield_date": "2021-03-31",
+   "yield_programme": "GBP",
+   "spread_pp": 4.6483,
+   "hsi_close": 28378.35,
+   "hsi_close_date": "2021-03-31",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20210401T000000.pdf"
+  },
+  {
+   "date": "2021-04-30",
+   "month": "2021-04",
+   "pe": 17.08,
+   "earnings_yield_pct": 5.8548,
+   "yield_closing_ref_10y_pct": 1.23,
+   "yield_indicative_10y_pct": 1.231,
+   "yield_date": "2021-04-30",
+   "yield_programme": "GBP",
+   "spread_pp": 4.6248,
+   "hsi_close": 28724.88,
+   "hsi_close_date": "2021-04-30",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20210503T000000.pdf"
+  },
+  {
+   "date": "2021-05-31",
+   "month": "2021-05",
+   "pe": 17.34,
+   "earnings_yield_pct": 5.767,
+   "yield_closing_ref_10y_pct": 1.154,
+   "yield_indicative_10y_pct": 1.148,
+   "yield_date": "2021-05-31",
+   "yield_programme": "GBP",
+   "spread_pp": 4.613,
+   "hsi_close": 29151.8,
+   "hsi_close_date": "2021-05-31",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20210601T000000.pdf"
+  },
+  {
+   "date": "2021-06-30",
+   "month": "2021-06",
+   "pe": 17.64,
+   "earnings_yield_pct": 5.6689,
+   "yield_closing_ref_10y_pct": 1.297,
+   "yield_indicative_10y_pct": 1.301,
+   "yield_date": "2021-06-30",
+   "yield_programme": "GBP",
+   "spread_pp": 4.3719,
+   "hsi_close": 28827.95,
+   "hsi_close_date": "2021-06-30",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20210702T000000.pdf"
+  },
+  {
+   "date": "2021-07-31",
+   "month": "2021-07",
+   "pe": 16.06,
+   "earnings_yield_pct": 6.2267,
+   "yield_closing_ref_10y_pct": 1.067,
+   "yield_indicative_10y_pct": 1.069,
+   "yield_date": "2021-07-30",
+   "yield_programme": "GBP",
+   "spread_pp": 5.1597,
+   "hsi_close": 25961.03,
+   "hsi_close_date": "2021-07-30",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20210802T000000.pdf"
+  },
+  {
+   "date": "2021-08-31",
+   "month": "2021-08",
+   "pe": 16.01,
+   "earnings_yield_pct": 6.2461,
+   "yield_closing_ref_10y_pct": 1.145,
+   "yield_indicative_10y_pct": 1.138,
+   "yield_date": "2021-08-31",
+   "yield_programme": "GBP",
+   "spread_pp": 5.1011,
+   "hsi_close": 25878.99,
+   "hsi_close_date": "2021-08-31",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20210901T000000.pdf"
+  },
+  {
+   "date": "2021-09-30",
+   "month": "2021-09",
+   "pe": 15.96,
+   "earnings_yield_pct": 6.2657,
+   "yield_closing_ref_10y_pct": 1.36,
+   "yield_indicative_10y_pct": 1.355,
+   "yield_date": "2021-09-30",
+   "yield_programme": "GBP",
+   "spread_pp": 4.9057,
+   "hsi_close": 24575.64,
+   "hsi_close_date": "2021-09-30",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20211004T000000.pdf"
+  },
+  {
+   "date": "2021-10-31",
+   "month": "2021-10",
+   "pe": 16.48,
+   "earnings_yield_pct": 6.068,
+   "yield_closing_ref_10y_pct": 1.551,
+   "yield_indicative_10y_pct": 1.514,
+   "yield_date": "2021-10-29",
+   "yield_programme": "GBP",
+   "spread_pp": 4.517,
+   "hsi_close": 25377.24,
+   "hsi_close_date": "2021-10-29",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20211101T000000.pdf"
+  },
+  {
+   "date": "2021-11-30",
+   "month": "2021-11",
+   "pe": 15.25,
+   "earnings_yield_pct": 6.5574,
+   "yield_closing_ref_10y_pct": 1.519,
+   "yield_indicative_10y_pct": 1.543,
+   "yield_date": "2021-11-30",
+   "yield_programme": "GBP",
+   "spread_pp": 5.0384,
+   "hsi_close": 23475.26,
+   "hsi_close_date": "2021-11-30",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20211201T000000.pdf"
+  },
+  {
+   "date": "2021-12-31",
+   "month": "2021-12",
+   "pe": 15.47,
+   "earnings_yield_pct": 6.4641,
+   "yield_closing_ref_10y_pct": 1.509,
+   "yield_indicative_10y_pct": 1.504,
+   "yield_date": "2021-12-31",
+   "yield_programme": "GBP",
+   "spread_pp": 4.9551,
+   "hsi_close": 23397.67,
+   "hsi_close_date": "2021-12-31",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20220103T000000.pdf"
+  },
+  {
+   "date": "2022-01-31",
+   "month": "2022-01",
+   "pe": 15.65,
+   "earnings_yield_pct": 6.3898,
+   "yield_closing_ref_10y_pct": 1.717,
+   "yield_indicative_10y_pct": 1.717,
+   "yield_date": "2022-01-31",
+   "yield_programme": "GBP",
+   "spread_pp": 4.6728,
+   "hsi_close": 23802.26,
+   "hsi_close_date": "2022-01-31",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20220204T000000.pdf"
+  },
+  {
+   "date": "2022-02-28",
+   "month": "2022-02",
+   "pe": 13.68,
+   "earnings_yield_pct": 7.3099,
+   "yield_closing_ref_10y_pct": 1.795,
+   "yield_indicative_10y_pct": 1.777,
+   "yield_date": "2022-02-28",
+   "yield_programme": "GBP",
+   "spread_pp": 5.5149,
+   "hsi_close": 22713.02,
+   "hsi_close_date": "2022-02-28",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20220301T000000.pdf"
+  },
+  {
+   "date": "2022-03-31",
+   "month": "2022-03",
+   "pe": 13.06,
+   "earnings_yield_pct": 7.657,
+   "yield_closing_ref_10y_pct": 2.06,
+   "yield_indicative_10y_pct": 2.063,
+   "yield_date": "2022-03-31",
+   "yield_programme": "GBP",
+   "spread_pp": 5.597,
+   "hsi_close": 21996.85,
+   "hsi_close_date": "2022-03-31",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20220401T000000.pdf"
+  },
+  {
+   "date": "2022-04-30",
+   "month": "2022-04",
+   "pe": 11.64,
+   "earnings_yield_pct": 8.5911,
+   "yield_closing_ref_10y_pct": 2.734,
+   "yield_indicative_10y_pct": 2.728,
+   "yield_date": "2022-04-29",
+   "yield_programme": "GBP",
+   "spread_pp": 5.8571,
+   "hsi_close": 21089.39,
+   "hsi_close_date": "2022-04-29",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20220503T000000.pdf"
+  },
+  {
+   "date": "2022-05-31",
+   "month": "2022-05",
+   "pe": 11.79,
+   "earnings_yield_pct": 8.4818,
+   "yield_closing_ref_10y_pct": 2.693,
+   "yield_indicative_10y_pct": 2.692,
+   "yield_date": "2022-05-31",
+   "yield_programme": "GBP",
+   "spread_pp": 5.7888,
+   "hsi_close": 21415.2,
+   "hsi_close_date": "2022-05-31",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20220601T000000.pdf"
+  },
+  {
+   "date": "2022-06-30",
+   "month": "2022-06",
+   "pe": 12.09,
+   "earnings_yield_pct": 8.2713,
+   "yield_closing_ref_10y_pct": 2.971,
+   "yield_indicative_10y_pct": 3.007,
+   "yield_date": "2022-06-30",
+   "yield_programme": "GBP",
+   "spread_pp": 5.3003,
+   "hsi_close": 21859.79,
+   "hsi_close_date": "2022-06-30",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20220704T000000.pdf"
+  },
+  {
+   "date": "2022-07-31",
+   "month": "2022-07",
+   "pe": 11.14,
+   "earnings_yield_pct": 8.9767,
+   "yield_closing_ref_10y_pct": 2.537,
+   "yield_indicative_10y_pct": 2.576,
+   "yield_date": "2022-07-29",
+   "yield_programme": "GBP",
+   "spread_pp": 6.4397,
+   "hsi_close": 20156.51,
+   "hsi_close_date": "2022-07-29",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20220801T000000.pdf"
+  },
+  {
+   "date": "2022-08-31",
+   "month": "2022-08",
+   "pe": 11.03,
+   "earnings_yield_pct": 9.0662,
+   "yield_closing_ref_10y_pct": 3.032,
+   "yield_indicative_10y_pct": 3.038,
+   "yield_date": "2022-08-31",
+   "yield_programme": "GBP",
+   "spread_pp": 6.0342,
+   "hsi_close": 19954.39,
+   "hsi_close_date": "2022-08-31",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20220901T000000.pdf"
+  },
+  {
+   "date": "2022-09-30",
+   "month": "2022-09",
+   "pe": 9.69,
+   "earnings_yield_pct": 10.3199,
+   "yield_closing_ref_10y_pct": 3.557,
+   "yield_indicative_10y_pct": 3.568,
+   "yield_date": "2022-09-30",
+   "yield_programme": "GBP",
+   "spread_pp": 6.7629,
+   "hsi_close": 17222.83,
+   "hsi_close_date": "2022-09-30",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20221003T000000.pdf"
+  },
+  {
+   "date": "2022-10-31",
+   "month": "2022-10",
+   "pe": 8.26,
+   "earnings_yield_pct": 12.1065,
+   "yield_closing_ref_10y_pct": 3.93,
+   "yield_indicative_10y_pct": 3.937,
+   "yield_date": "2022-10-31",
+   "yield_programme": "GBP",
+   "spread_pp": 8.1765,
+   "hsi_close": 14687.02,
+   "hsi_close_date": "2022-10-31",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20221101T000000.pdf"
+  },
+  {
+   "date": "2022-11-30",
+   "month": "2022-11",
+   "pe": 10.46,
+   "earnings_yield_pct": 9.5602,
+   "yield_closing_ref_10y_pct": 3.556,
+   "yield_indicative_10y_pct": 3.569,
+   "yield_date": "2022-11-30",
+   "yield_programme": "GBP",
+   "spread_pp": 6.0042,
+   "hsi_close": 18597.23,
+   "hsi_close_date": "2022-11-30",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20221201T000000.pdf"
+  },
+  {
+   "date": "2022-12-31",
+   "month": "2022-12",
+   "pe": 11.26,
+   "earnings_yield_pct": 8.881,
+   "yield_closing_ref_10y_pct": 3.645,
+   "yield_indicative_10y_pct": 3.632,
+   "yield_date": "2022-12-30",
+   "yield_programme": "GBP",
+   "spread_pp": 5.236,
+   "hsi_close": 19781.41,
+   "hsi_close_date": "2022-12-30",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20230103T000000.pdf"
+  },
+  {
+   "date": "2023-01-31",
+   "month": "2023-01",
+   "pe": 12.32,
+   "earnings_yield_pct": 8.1169,
+   "yield_closing_ref_10y_pct": 3.124,
+   "yield_indicative_10y_pct": 3.109,
+   "yield_date": "2023-01-31",
+   "yield_programme": "GBP",
+   "spread_pp": 4.9929,
+   "hsi_close": 21842.33,
+   "hsi_close_date": "2023-01-31",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20230201T000000.pdf"
+  },
+  {
+   "date": "2023-02-28",
+   "month": "2023-02",
+   "pe": 11.08,
+   "earnings_yield_pct": 9.0253,
+   "yield_closing_ref_10y_pct": 3.838,
+   "yield_indicative_10y_pct": 3.816,
+   "yield_date": "2023-02-28",
+   "yield_programme": "GBP",
+   "spread_pp": 5.1873,
+   "hsi_close": 19785.94,
+   "hsi_close_date": "2023-02-28",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20230301T000000.pdf"
+  },
+  {
+   "date": "2023-03-31",
+   "month": "2023-03",
+   "pe": 12.2,
+   "earnings_yield_pct": 8.1967,
+   "yield_closing_ref_10y_pct": 3.22,
+   "yield_indicative_10y_pct": 3.178,
+   "yield_date": "2023-03-31",
+   "yield_programme": "GBP",
+   "spread_pp": 4.9767,
+   "hsi_close": 20400.11,
+   "hsi_close_date": "2023-03-31",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20230403T000000.pdf"
+  },
+  {
+   "date": "2023-04-30",
+   "month": "2023-04",
+   "pe": 12.07,
+   "earnings_yield_pct": 8.285,
+   "yield_closing_ref_10y_pct": 3.146,
+   "yield_indicative_10y_pct": 3.159,
+   "yield_date": "2023-04-28",
+   "yield_programme": "GBP",
+   "spread_pp": 5.139,
+   "hsi_close": 19894.57,
+   "hsi_close_date": "2023-04-28",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20230502T000000.pdf"
+  },
+  {
+   "date": "2023-05-31",
+   "month": "2023-05",
+   "pe": 11.02,
+   "earnings_yield_pct": 9.0744,
+   "yield_closing_ref_10y_pct": 3.468,
+   "yield_indicative_10y_pct": 3.466,
+   "yield_date": "2023-05-31",
+   "yield_programme": "GBP",
+   "spread_pp": 5.6064,
+   "hsi_close": 18234.27,
+   "hsi_close_date": "2023-05-31",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20230601T000000.pdf"
+  },
+  {
+   "date": "2023-06-30",
+   "month": "2023-06",
+   "pe": 11.55,
+   "earnings_yield_pct": 8.658,
+   "yield_closing_ref_10y_pct": 3.683,
+   "yield_indicative_10y_pct": 3.681,
+   "yield_date": "2023-06-30",
+   "yield_programme": "GBP",
+   "spread_pp": 4.975,
+   "hsi_close": 18916.43,
+   "hsi_close_date": "2023-06-30",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20230703T000000.pdf"
+  },
+  {
+   "date": "2023-07-31",
+   "month": "2023-07",
+   "pe": 12.26,
+   "earnings_yield_pct": 8.1566,
+   "yield_closing_ref_10y_pct": 3.857,
+   "yield_indicative_10y_pct": 3.814,
+   "yield_date": "2023-07-31",
+   "yield_programme": "GBP",
+   "spread_pp": 4.2996,
+   "hsi_close": 20078.94,
+   "hsi_close_date": "2023-07-31",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20230801T000000.pdf"
+  },
+  {
+   "date": "2023-08-31",
+   "month": "2023-08",
+   "pe": 11.22,
+   "earnings_yield_pct": 8.9127,
+   "yield_closing_ref_10y_pct": 3.796,
+   "yield_indicative_10y_pct": 3.815,
+   "yield_date": "2023-08-31",
+   "yield_programme": "GBP",
+   "spread_pp": 5.1167,
+   "hsi_close": 18382.06,
+   "hsi_close_date": "2023-08-31",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20230901T000000.pdf"
+  },
+  {
+   "date": "2023-09-30",
+   "month": "2023-09",
+   "pe": 10.73,
+   "earnings_yield_pct": 9.3197,
+   "yield_closing_ref_10y_pct": 4.157,
+   "yield_indicative_10y_pct": 4.207,
+   "yield_date": "2023-09-29",
+   "yield_programme": "GBP",
+   "spread_pp": 5.1627,
+   "hsi_close": 17809.66,
+   "hsi_close_date": "2023-09-29",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20231003T000000.pdf"
+  },
+  {
+   "date": "2023-10-31",
+   "month": "2023-10",
+   "pe": 10.31,
+   "earnings_yield_pct": 9.6993,
+   "yield_closing_ref_10y_pct": 4.319,
+   "yield_indicative_10y_pct": 4.302,
+   "yield_date": "2023-10-31",
+   "yield_programme": "GBP",
+   "spread_pp": 5.3803,
+   "hsi_close": 17112.48,
+   "hsi_close_date": "2023-10-31",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20231101T000000.pdf"
+  },
+  {
+   "date": "2023-11-30",
+   "month": "2023-11",
+   "pe": 10.27,
+   "earnings_yield_pct": 9.7371,
+   "yield_closing_ref_10y_pct": 3.715,
+   "yield_indicative_10y_pct": 3.68,
+   "yield_date": "2023-11-30",
+   "yield_programme": "GBP",
+   "spread_pp": 6.0221,
+   "hsi_close": 17042.88,
+   "hsi_close_date": "2023-11-30",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20231201T000000.pdf"
+  },
+  {
+   "date": "2023-12-31",
+   "month": "2023-12",
+   "pe": 10.58,
+   "earnings_yield_pct": 9.4518,
+   "yield_closing_ref_10y_pct": 3.216,
+   "yield_indicative_10y_pct": 3.233,
+   "yield_date": "2023-12-29",
+   "yield_programme": "GBP",
+   "spread_pp": 6.2358,
+   "hsi_close": 17047.39,
+   "hsi_close_date": "2023-12-29",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20240102T000000.pdf"
+  },
+  {
+   "date": "2024-01-31",
+   "month": "2024-01",
+   "pe": 9.61,
+   "earnings_yield_pct": 10.4058,
+   "yield_closing_ref_10y_pct": 3.521,
+   "yield_indicative_10y_pct": 3.516,
+   "yield_date": "2024-01-31",
+   "yield_programme": "GBP",
+   "spread_pp": 6.8848,
+   "hsi_close": 15485.07,
+   "hsi_close_date": "2024-01-31",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20240201T000000.pdf"
+  },
+  {
+   "date": "2024-02-29",
+   "month": "2024-02",
+   "pe": 9.56,
+   "earnings_yield_pct": 10.4603,
+   "yield_closing_ref_10y_pct": 3.795,
+   "yield_indicative_10y_pct": 3.781,
+   "yield_date": "2024-02-29",
+   "yield_programme": "GBP",
+   "spread_pp": 6.6653,
+   "hsi_close": 16511.44,
+   "hsi_close_date": "2024-02-29",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20240301T000000.pdf"
+  },
+  {
+   "date": "2024-03-31",
+   "month": "2024-03",
+   "pe": 9.45,
+   "earnings_yield_pct": 10.582,
+   "yield_closing_ref_10y_pct": 3.696,
+   "yield_indicative_10y_pct": 3.711,
+   "yield_date": "2024-03-28",
+   "yield_programme": "GBP",
+   "spread_pp": 6.886,
+   "hsi_close": 16541.42,
+   "hsi_close_date": "2024-03-28",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20240402T000000.pdf"
+  },
+  {
+   "date": "2024-04-30",
+   "month": "2024-04",
+   "pe": 10.2,
+   "earnings_yield_pct": 9.8039,
+   "yield_closing_ref_10y_pct": 3.973,
+   "yield_indicative_10y_pct": 3.946,
+   "yield_date": "2024-04-30",
+   "yield_programme": "GBP",
+   "spread_pp": 5.8309,
+   "hsi_close": 17763.03,
+   "hsi_close_date": "2024-04-30",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20240502T000000.pdf"
+  },
+  {
+   "date": "2024-05-31",
+   "month": "2024-05",
+   "pe": 10.58,
+   "earnings_yield_pct": 9.4518,
+   "yield_closing_ref_10y_pct": 3.834,
+   "yield_indicative_10y_pct": 3.826,
+   "yield_date": "2024-05-31",
+   "yield_programme": "GBP",
+   "spread_pp": 5.6178,
+   "hsi_close": 18079.61,
+   "hsi_close_date": "2024-05-31",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20240603T000000.pdf"
+  },
+  {
+   "date": "2024-06-30",
+   "month": "2024-06",
+   "pe": 10.26,
+   "earnings_yield_pct": 9.7466,
+   "yield_closing_ref_10y_pct": 3.522,
+   "yield_indicative_10y_pct": 3.539,
+   "yield_date": "2024-06-28",
+   "yield_programme": "GBP",
+   "spread_pp": 6.2246,
+   "hsi_close": 17718.61,
+   "hsi_close_date": "2024-06-28",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20240702T000000.pdf"
+  },
+  {
+   "date": "2024-08-31",
+   "month": "2024-08",
+   "pe": 10.42,
+   "earnings_yield_pct": 9.5969,
+   "yield_closing_ref_10y_pct": 2.896,
+   "yield_indicative_10y_pct": 2.885,
+   "yield_date": "2024-08-30",
+   "yield_programme": "GBP",
+   "spread_pp": 6.7009,
+   "hsi_close": 17989.07,
+   "hsi_close_date": "2024-08-30",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20240902T000000.pdf"
+  },
+  {
+   "date": "2024-09-30",
+   "month": "2024-09",
+   "pe": 12.32,
+   "earnings_yield_pct": 8.1169,
+   "yield_closing_ref_10y_pct": 2.764,
+   "yield_indicative_10y_pct": 2.765,
+   "yield_date": "2024-09-30",
+   "yield_programme": "GBP",
+   "spread_pp": 5.3529,
+   "hsi_close": 21133.68,
+   "hsi_close_date": "2024-09-30",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20241002T000000.pdf"
+  },
+  {
+   "date": "2024-11-30",
+   "month": "2024-11",
+   "pe": 11.31,
+   "earnings_yield_pct": 8.8417,
+   "yield_closing_ref_10y_pct": 3.27,
+   "yield_indicative_10y_pct": 3.281,
+   "yield_date": "2024-11-29",
+   "yield_programme": "GBP",
+   "spread_pp": 5.5717,
+   "hsi_close": 19423.61,
+   "hsi_close_date": "2024-11-29",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20241202T000000.pdf"
+  },
+  {
+   "date": "2024-12-31",
+   "month": "2024-12",
+   "pe": 11.75,
+   "earnings_yield_pct": 8.5106,
+   "yield_closing_ref_10y_pct": 3.698,
+   "yield_indicative_10y_pct": 3.743,
+   "yield_date": "2024-12-31",
+   "yield_programme": "GBP",
+   "spread_pp": 4.8126,
+   "hsi_close": 20059.95,
+   "hsi_close_date": "2024-12-31",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20250102T000000.pdf"
+  },
+  {
+   "date": "2025-02-28",
+   "month": "2025-02",
+   "pe": 13.25,
+   "earnings_yield_pct": 7.5472,
+   "yield_closing_ref_10y_pct": 3.569,
+   "yield_indicative_10y_pct": 3.569,
+   "yield_date": "2025-02-28",
+   "yield_programme": "IBP/GSBP",
+   "spread_pp": 3.9782,
+   "hsi_close": 22941.32,
+   "hsi_close_date": "2025-02-28",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20250303T000000.pdf"
+  },
+  {
+   "date": "2025-05-31",
+   "month": "2025-05",
+   "pe": 11.58,
+   "earnings_yield_pct": 8.6356,
+   "yield_closing_ref_10y_pct": 3.009,
+   "yield_indicative_10y_pct": 3.012,
+   "yield_date": "2025-05-30",
+   "yield_programme": "IBP/GSBP",
+   "spread_pp": 5.6266,
+   "hsi_close": 23289.77,
+   "hsi_close_date": "2025-05-30",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20250602T000000.pdf"
+  },
+  {
+   "date": "2025-06-30",
+   "month": "2025-06",
+   "pe": 12.13,
+   "earnings_yield_pct": 8.244,
+   "yield_closing_ref_10y_pct": 2.881,
+   "yield_indicative_10y_pct": 2.898,
+   "yield_date": "2025-06-30",
+   "yield_programme": "IBP/GSBP",
+   "spread_pp": 5.363,
+   "hsi_close": 24072.28,
+   "hsi_close_date": "2025-06-30",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20250702T000000.pdf"
+  },
+  {
+   "date": "2025-07-31",
+   "month": "2025-07",
+   "pe": 12.45,
+   "earnings_yield_pct": 8.0321,
+   "yield_closing_ref_10y_pct": 2.996,
+   "yield_indicative_10y_pct": 2.998,
+   "yield_date": "2025-07-31",
+   "yield_programme": "IBP/GSBP",
+   "spread_pp": 5.0361,
+   "hsi_close": 24773.33,
+   "hsi_close_date": "2025-07-31",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20250801T000000.pdf"
+  },
+  {
+   "date": "2025-08-31",
+   "month": "2025-08",
+   "pe": 12.6,
+   "earnings_yield_pct": 7.9365,
+   "yield_closing_ref_10y_pct": 3.003,
+   "yield_indicative_10y_pct": 3.006,
+   "yield_date": "2025-08-29",
+   "yield_programme": "IBP/GSBP",
+   "spread_pp": 4.9335,
+   "hsi_close": 25077.62,
+   "hsi_close_date": "2025-08-29",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20250901T000000.pdf"
+  },
+  {
+   "date": "2025-09-30",
+   "month": "2025-09",
+   "pe": 13.66,
+   "earnings_yield_pct": 7.3206,
+   "yield_closing_ref_10y_pct": 2.977,
+   "yield_indicative_10y_pct": 3.007,
+   "yield_date": "2025-09-30",
+   "yield_programme": "IBP/GSBP",
+   "spread_pp": 4.3436,
+   "hsi_close": 26855.56,
+   "hsi_close_date": "2025-09-30",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20251002T000000.pdf"
+  },
+  {
+   "date": "2025-10-31",
+   "month": "2025-10",
+   "pe": 13.17,
+   "earnings_yield_pct": 7.593,
+   "yield_closing_ref_10y_pct": 2.902,
+   "yield_indicative_10y_pct": 2.899,
+   "yield_date": "2025-10-31",
+   "yield_programme": "IBP/GSBP",
+   "spread_pp": 4.691,
+   "hsi_close": 25906.65,
+   "hsi_close_date": "2025-10-31",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20251104T000000.pdf"
+  },
+  {
+   "date": "2025-11-30",
+   "month": "2025-11",
+   "pe": 13.15,
+   "earnings_yield_pct": 7.6046,
+   "yield_closing_ref_10y_pct": 2.971,
+   "yield_indicative_10y_pct": 2.975,
+   "yield_date": "2025-11-28",
+   "yield_programme": "IBP/GSBP",
+   "spread_pp": 4.6336,
+   "hsi_close": 25858.89,
+   "hsi_close_date": "2025-11-28",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20251201T000000.pdf"
+  },
+  {
+   "date": "2025-12-31",
+   "month": "2025-12",
+   "pe": 13.21,
+   "earnings_yield_pct": 7.57,
+   "yield_closing_ref_10y_pct": 3.043,
+   "yield_indicative_10y_pct": 3.043,
+   "yield_date": "2025-12-31",
+   "yield_programme": "IBP/GSBP",
+   "spread_pp": 4.527,
+   "hsi_close": 25630.54,
+   "hsi_close_date": "2025-12-31",
+   "pe_source_url": "https://www.hsi.com.hk/content/dam/wpb/hsil/en_hk/monthly_roundup/content/20260102T000000.pdf"
+  },
+  {
+   "date": "2026-01-30",
+   "pe": 14.1,
+   "earnings_yield_pct": 7.0922,
+   "yield_closing_ref_10y_pct": 3.134,
+   "yield_indicative_10y_pct": 3.133,
+   "yield_date": "2026-01-30",
+   "spread_pp": 3.9582,
+   "hsi_close": 27387.11,
+   "hsi_close_date": "2026-01-30"
+  },
+  {
+   "date": "2026-02-27",
+   "pe": 13.65,
+   "earnings_yield_pct": 7.326,
+   "yield_closing_ref_10y_pct": 2.762,
+   "yield_indicative_10y_pct": 2.778,
+   "yield_date": "2026-02-27",
+   "spread_pp": 4.564,
+   "hsi_close": 26630.54,
+   "hsi_close_date": "2026-02-27"
+  },
+  {
+   "date": "2026-03-31",
+   "pe": 13.52,
+   "earnings_yield_pct": 7.3964,
+   "yield_closing_ref_10y_pct": 2.84,
+   "yield_indicative_10y_pct": 2.838,
+   "yield_date": "2026-03-31",
+   "spread_pp": 4.5564,
+   "hsi_close": 24788.14,
+   "hsi_close_date": "2026-03-31"
+  },
+  {
+   "date": "2026-04-30",
+   "pe": 14.08,
+   "earnings_yield_pct": 7.1023,
+   "yield_closing_ref_10y_pct": 2.944,
+   "yield_indicative_10y_pct": 2.94,
+   "yield_date": "2026-04-30",
+   "spread_pp": 4.1583,
+   "hsi_close": 25776.53,
+   "hsi_close_date": "2026-04-30"
+  },
+  {
+   "date": "2026-05-29",
+   "pe": 13.68,
+   "earnings_yield_pct": 7.3099,
+   "yield_closing_ref_10y_pct": 3.215,
+   "yield_indicative_10y_pct": 3.21,
+   "yield_date": "2026-05-29",
+   "spread_pp": 4.0949,
+   "hsi_close": 25182.39,
+   "hsi_close_date": "2026-05-29"
+  },
+  {
+   "date": "2026-06-30",
+   "pe": 12.68,
+   "earnings_yield_pct": 7.8864,
+   "yield_closing_ref_10y_pct": 3.232,
+   "yield_indicative_10y_pct": 3.25,
+   "yield_date": "2026-06-30",
+   "spread_pp": 4.6544,
+   "hsi_close": 22881.02,
+   "hsi_close_date": "2026-06-30"
+  },
+  {
+   "date": "2026-07-31",
+   "pe": 14.33,
+   "earnings_yield_pct": 6.9784,
+   "yield_closing_ref_10y_pct": 3.446,
+   "yield_indicative_10y_pct": 3.447,
+   "yield_date": "2026-07-31",
+   "spread_pp": 3.5324,
+   "hsi_close": 25884.43,
+   "hsi_close_date": "2026-07-31"
+  },
+  {
+   "date": "2026-08-31",
+   "pe": 14.16,
+   "earnings_yield_pct": 7.0621,
+   "yield_closing_ref_10y_pct": 3.505,
+   "yield_indicative_10y_pct": 3.516,
+   "yield_date": "2026-08-31",
+   "spread_pp": 3.5571,
+   "hsi_close": 25566.99,
+   "hsi_close_date": "2026-08-31"
+  },
+  {
+   "date": "2026-09-30",
+   "pe": 13.79,
+   "earnings_yield_pct": 7.2516,
+   "yield_closing_ref_10y_pct": 4.022,
+   "yield_indicative_10y_pct": 3.987,
+   "yield_date": "2026-09-30",
+   "spread_pp": 3.2296,
+   "hsi_close": 24613.27,
+   "hsi_close_date": "2026-09-30"
+  },
+  {
+   "date": "2026-10-30",
+   "pe": 13.04,
+   "earnings_yield_pct": 7.6687,
+   "yield_closing_ref_10y_pct": 3.84,
+   "yield_indicative_10y_pct": 3.838,
+   "yield_date": "2026-10-30",
+   "spread_pp": 3.8287,
+   "hsi_close": 23294.42,
+   "hsi_close_date": "2026-10-30"
+  },
+  {
+   "date": "2026-11-30",
+   "pe": 12.82,
+   "earnings_yield_pct": 7.8003,
+   "yield_closing_ref_10y_pct": 3.839,
+   "yield_indicative_10y_pct": 3.85,
+   "yield_date": "2026-11-30",
+   "spread_pp": 3.9613,
+   "hsi_close": 22902.43,
+   "hsi_close_date": "2026-11-30"
+  },
+  {
+   "date": "2026-12-31",
+   "pe": 12.8,
+   "earnings_yield_pct": 7.8125,
+   "yield_closing_ref_10y_pct": null,
+   "yield_indicative_10y_pct": null,
+   "yield_date": null,
+   "spread_pp": null,
+   "hsi_close": 22723.81,
+   "hsi_close_date": "2026-12-30"
+  }
+ ],
+ "yield_daily_series": [
+  {
+   "date": "2025-01-15",
+   "yield_indicative_10y_pct": null,
+   "yield_closing_ref_10y_pct": 4.047
+  },
+  {
+   "date": "2025-01-16",
+   "yield_indicative_10y_pct": 3.912,
+   "yield_closing_ref_10y_pct": 3.935
+  },
+  {
+   "date": "2025-01-17",
+   "yield_indicative_10y_pct": 3.908,
+   "yield_closing_ref_10y_pct": 3.914
+  },
+  {
+   "date": "2025-01-20",
+   "yield_indicative_10y_pct": 3.942,
+   "yield_closing_ref_10y_pct": 3.946
+  },
+  {
+   "date": "2025-01-21",
+   "yield_indicative_10y_pct": 3.887,
+   "yield_closing_ref_10y_pct": 3.872
+  },
+  {
+   "date": "2025-01-22",
+   "yield_indicative_10y_pct": 3.889,
+   "yield_closing_ref_10y_pct": 3.885
+  },
+  {
+   "date": "2025-01-23",
+   "yield_indicative_10y_pct": 3.893,
+   "yield_closing_ref_10y_pct": 3.885
+  },
+  {
+   "date": "2025-01-24",
+   "yield_indicative_10y_pct": 3.883,
+   "yield_closing_ref_10y_pct": 3.883
+  },
+  {
+   "date": "2025-01-27",
+   "yield_indicative_10y_pct": 3.832,
+   "yield_closing_ref_10y_pct": 3.816
+  },
+  {
+   "date": "2025-01-28",
+   "yield_indicative_10y_pct": 3.808,
+   "yield_closing_ref_10y_pct": 3.796
+  },
+  {
+   "date": "2025-02-03",
+   "yield_indicative_10y_pct": 3.786,
+   "yield_closing_ref_10y_pct": 3.762
+  },
+  {
+   "date": "2025-02-04",
+   "yield_indicative_10y_pct": 3.796,
+   "yield_closing_ref_10y_pct": 3.801
+  },
+  {
+   "date": "2025-02-05",
+   "yield_indicative_10y_pct": 3.749,
+   "yield_closing_ref_10y_pct": 3.735
+  },
+  {
+   "date": "2025-02-06",
+   "yield_indicative_10y_pct": 3.664,
+   "yield_closing_ref_10y_pct": 3.661
+  },
+  {
+   "date": "2025-02-07",
+   "yield_indicative_10y_pct": 3.676,
+   "yield_closing_ref_10y_pct": 3.68
+  },
+  {
+   "date": "2025-02-10",
+   "yield_indicative_10y_pct": 3.717,
+   "yield_closing_ref_10y_pct": 3.72
+  },
+  {
+   "date": "2025-02-11",
+   "yield_indicative_10y_pct": 3.729,
+   "yield_closing_ref_10y_pct": 3.729
+  },
+  {
+   "date": "2025-02-12",
+   "yield_indicative_10y_pct": 3.759,
+   "yield_closing_ref_10y_pct": 3.76
+  },
+  {
+   "date": "2025-02-13",
+   "yield_indicative_10y_pct": 3.85,
+   "yield_closing_ref_10y_pct": 3.861
+  },
+  {
+   "date": "2025-02-14",
+   "yield_indicative_10y_pct": 3.801,
+   "yield_closing_ref_10y_pct": 3.8
+  },
+  {
+   "date": "2025-02-17",
+   "yield_indicative_10y_pct": 3.754,
+   "yield_closing_ref_10y_pct": 3.754
+  },
+  {
+   "date": "2025-02-18",
+   "yield_indicative_10y_pct": 3.766,
+   "yield_closing_ref_10y_pct": 3.767
+  },
+  {
+   "date": "2025-02-19",
+   "yield_indicative_10y_pct": 3.795,
+   "yield_closing_ref_10y_pct": 3.796
+  },
+  {
+   "date": "2025-02-20",
+   "yield_indicative_10y_pct": 3.758,
+   "yield_closing_ref_10y_pct": 3.753
+  },
+  {
+   "date": "2025-02-21",
+   "yield_indicative_10y_pct": 3.745,
+   "yield_closing_ref_10y_pct": 3.752
+  },
+  {
+   "date": "2025-02-24",
+   "yield_indicative_10y_pct": 3.704,
+   "yield_closing_ref_10y_pct": 3.724
+  },
+  {
+   "date": "2025-02-25",
+   "yield_indicative_10y_pct": 3.646,
+   "yield_closing_ref_10y_pct": 3.636
+  },
+  {
+   "date": "2025-02-26",
+   "yield_indicative_10y_pct": 3.607,
+   "yield_closing_ref_10y_pct": 3.64
+  },
+  {
+   "date": "2025-02-27",
+   "yield_indicative_10y_pct": 3.594,
+   "yield_closing_ref_10y_pct": 3.596
+  },
+  {
+   "date": "2025-02-28",
+   "yield_indicative_10y_pct": 3.569,
+   "yield_closing_ref_10y_pct": 3.569
+  },
+  {
+   "date": "2025-03-03",
+   "yield_indicative_10y_pct": 3.599,
+   "yield_closing_ref_10y_pct": 3.566
+  },
+  {
+   "date": "2025-03-04",
+   "yield_indicative_10y_pct": 3.452,
+   "yield_closing_ref_10y_pct": 3.452
+  },
+  {
+   "date": "2025-03-05",
+   "yield_indicative_10y_pct": 3.542,
+   "yield_closing_ref_10y_pct": 3.534
+  },
+  {
+   "date": "2025-03-06",
+   "yield_indicative_10y_pct": 3.597,
+   "yield_closing_ref_10y_pct": 3.586
+  },
+  {
+   "date": "2025-03-07",
+   "yield_indicative_10y_pct": 3.498,
+   "yield_closing_ref_10y_pct": 3.492
+  },
+  {
+   "date": "2025-03-10",
+   "yield_indicative_10y_pct": 3.529,
+   "yield_closing_ref_10y_pct": 3.532
+  },
+  {
+   "date": "2025-03-11",
+   "yield_indicative_10y_pct": 3.423,
+   "yield_closing_ref_10y_pct": 3.421
+  },
+  {
+   "date": "2025-03-12",
+   "yield_indicative_10y_pct": 3.482,
+   "yield_closing_ref_10y_pct": 3.478
+  },
+  {
+   "date": "2025-03-13",
+   "yield_indicative_10y_pct": 3.561,
+   "yield_closing_ref_10y_pct": 3.557
+  },
+  {
+   "date": "2025-03-14",
+   "yield_indicative_10y_pct": 3.53,
+   "yield_closing_ref_10y_pct": 3.561
+  },
+  {
+   "date": "2025-03-17",
+   "yield_indicative_10y_pct": 3.598,
+   "yield_closing_ref_10y_pct": 3.592
+  },
+  {
+   "date": "2025-03-18",
+   "yield_indicative_10y_pct": 3.579,
+   "yield_closing_ref_10y_pct": 3.571
+  },
+  {
+   "date": "2025-03-19",
+   "yield_indicative_10y_pct": 3.557,
+   "yield_closing_ref_10y_pct": 3.548
+  },
+  {
+   "date": "2025-03-20",
+   "yield_indicative_10y_pct": 3.501,
+   "yield_closing_ref_10y_pct": 3.494
+  },
+  {
+   "date": "2025-03-21",
+   "yield_indicative_10y_pct": 3.481,
+   "yield_closing_ref_10y_pct": 3.505
+  },
+  {
+   "date": "2025-03-24",
+   "yield_indicative_10y_pct": 3.477,
+   "yield_closing_ref_10y_pct": 3.534
+  },
+  {
+   "date": "2025-03-25",
+   "yield_indicative_10y_pct": 3.578,
+   "yield_closing_ref_10y_pct": 3.579
+  },
+  {
+   "date": "2025-03-26",
+   "yield_indicative_10y_pct": 3.568,
+   "yield_closing_ref_10y_pct": 3.571
+  },
+  {
+   "date": "2025-03-27",
+   "yield_indicative_10y_pct": 3.567,
+   "yield_closing_ref_10y_pct": 3.579
+  },
+  {
+   "date": "2025-03-28",
+   "yield_indicative_10y_pct": 3.563,
+   "yield_closing_ref_10y_pct": 3.563
+  },
+  {
+   "date": "2025-03-31",
+   "yield_indicative_10y_pct": 3.512,
+   "yield_closing_ref_10y_pct": 3.459
+  },
+  {
+   "date": "2025-04-01",
+   "yield_indicative_10y_pct": 3.436,
+   "yield_closing_ref_10y_pct": 3.422
+  },
+  {
+   "date": "2025-04-02",
+   "yield_indicative_10y_pct": 3.429,
+   "yield_closing_ref_10y_pct": 3.411
+  },
+  {
+   "date": "2025-04-03",
+   "yield_indicative_10y_pct": 3.296,
+   "yield_closing_ref_10y_pct": 3.306
+  },
+  {
+   "date": "2025-04-07",
+   "yield_indicative_10y_pct": 3.15,
+   "yield_closing_ref_10y_pct": 3.13
+  },
+  {
+   "date": "2025-04-08",
+   "yield_indicative_10y_pct": 3.289,
+   "yield_closing_ref_10y_pct": 3.276
+  },
+  {
+   "date": "2025-04-09",
+   "yield_indicative_10y_pct": 3.377,
+   "yield_closing_ref_10y_pct": 3.377
+  },
+  {
+   "date": "2025-04-10",
+   "yield_indicative_10y_pct": 3.375,
+   "yield_closing_ref_10y_pct": 3.375
+  },
+  {
+   "date": "2025-04-11",
+   "yield_indicative_10y_pct": 3.384,
+   "yield_closing_ref_10y_pct": 3.422
+  },
+  {
+   "date": "2025-04-14",
+   "yield_indicative_10y_pct": 3.522,
+   "yield_closing_ref_10y_pct": 3.487
+  },
+  {
+   "date": "2025-04-15",
+   "yield_indicative_10y_pct": 3.386,
+   "yield_closing_ref_10y_pct": 3.402
+  },
+  {
+   "date": "2025-04-16",
+   "yield_indicative_10y_pct": 3.373,
+   "yield_closing_ref_10y_pct": 3.318
+  },
+  {
+   "date": "2025-04-17",
+   "yield_indicative_10y_pct": 3.298,
+   "yield_closing_ref_10y_pct": 3.293
+  },
+  {
+   "date": "2025-04-22",
+   "yield_indicative_10y_pct": 3.326,
+   "yield_closing_ref_10y_pct": 3.326
+  },
+  {
+   "date": "2025-04-23",
+   "yield_indicative_10y_pct": 3.308,
+   "yield_closing_ref_10y_pct": 3.298
+  },
+  {
+   "date": "2025-04-24",
+   "yield_indicative_10y_pct": 3.317,
+   "yield_closing_ref_10y_pct": 3.321
+  },
+  {
+   "date": "2025-04-25",
+   "yield_indicative_10y_pct": 3.322,
+   "yield_closing_ref_10y_pct": 3.308
+  },
+  {
+   "date": "2025-04-28",
+   "yield_indicative_10y_pct": 3.264,
+   "yield_closing_ref_10y_pct": 3.274
+  },
+  {
+   "date": "2025-04-29",
+   "yield_indicative_10y_pct": 3.236,
+   "yield_closing_ref_10y_pct": 3.238
+  },
+  {
+   "date": "2025-04-30",
+   "yield_indicative_10y_pct": 3.18,
+   "yield_closing_ref_10y_pct": 3.167
+  },
+  {
+   "date": "2025-05-02",
+   "yield_indicative_10y_pct": 3.231,
+   "yield_closing_ref_10y_pct": 3.234
+  },
+  {
+   "date": "2025-05-06",
+   "yield_indicative_10y_pct": 3.247,
+   "yield_closing_ref_10y_pct": 3.201
+  },
+  {
+   "date": "2025-05-07",
+   "yield_indicative_10y_pct": 3.162,
+   "yield_closing_ref_10y_pct": 3.126
+  },
+  {
+   "date": "2025-05-08",
+   "yield_indicative_10y_pct": 3.034,
+   "yield_closing_ref_10y_pct": 3.023
+  },
+  {
+   "date": "2025-05-09",
+   "yield_indicative_10y_pct": 3.109,
+   "yield_closing_ref_10y_pct": 3.104
+  },
+  {
+   "date": "2025-05-12",
+   "yield_indicative_10y_pct": 3.112,
+   "yield_closing_ref_10y_pct": 3.078
+  },
+  {
+   "date": "2025-05-13",
+   "yield_indicative_10y_pct": 3.102,
+   "yield_closing_ref_10y_pct": 3.079
+  },
+  {
+   "date": "2025-05-14",
+   "yield_indicative_10y_pct": 3.058,
+   "yield_closing_ref_10y_pct": 3.068
+  },
+  {
+   "date": "2025-05-15",
+   "yield_indicative_10y_pct": 3.129,
+   "yield_closing_ref_10y_pct": 3.134
+  },
+  {
+   "date": "2025-05-16",
+   "yield_indicative_10y_pct": 3.051,
+   "yield_closing_ref_10y_pct": 3.058
+  },
+  {
+   "date": "2025-05-19",
+   "yield_indicative_10y_pct": 3.115,
+   "yield_closing_ref_10y_pct": 3.151
+  },
+  {
+   "date": "2025-05-20",
+   "yield_indicative_10y_pct": 3.113,
+   "yield_closing_ref_10y_pct": 3.087
+  },
+  {
+   "date": "2025-05-21",
+   "yield_indicative_10y_pct": 3.159,
+   "yield_closing_ref_10y_pct": 3.199
+  },
+  {
+   "date": "2025-05-22",
+   "yield_indicative_10y_pct": 3.264,
+   "yield_closing_ref_10y_pct": 3.246
+  },
+  {
+   "date": "2025-05-23",
+   "yield_indicative_10y_pct": 3.251,
+   "yield_closing_ref_10y_pct": 3.193
+  },
+  {
+   "date": "2025-05-26",
+   "yield_indicative_10y_pct": 3.142,
+   "yield_closing_ref_10y_pct": 3.158
+  },
+  {
+   "date": "2025-05-27",
+   "yield_indicative_10y_pct": 3.14,
+   "yield_closing_ref_10y_pct": 3.139
+  },
+  {
+   "date": "2025-05-28",
+   "yield_indicative_10y_pct": 3.12,
+   "yield_closing_ref_10y_pct": 3.084
+  },
+  {
+   "date": "2025-05-29",
+   "yield_indicative_10y_pct": 3.084,
+   "yield_closing_ref_10y_pct": 3.084
+  },
+  {
+   "date": "2025-05-30",
+   "yield_indicative_10y_pct": 3.012,
+   "yield_closing_ref_10y_pct": 3.009
+  },
+  {
+   "date": "2025-06-02",
+   "yield_indicative_10y_pct": 3.048,
+   "yield_closing_ref_10y_pct": 3.055
+  },
+  {
+   "date": "2025-06-03",
+   "yield_indicative_10y_pct": 3.117,
+   "yield_closing_ref_10y_pct": 3.094
+  },
+  {
+   "date": "2025-06-04",
+   "yield_indicative_10y_pct": 3.115,
+   "yield_closing_ref_10y_pct": 3.124
+  },
+  {
+   "date": "2025-06-05",
+   "yield_indicative_10y_pct": 3.078,
+   "yield_closing_ref_10y_pct": 3.079
+  },
+  {
+   "date": "2025-06-06",
+   "yield_indicative_10y_pct": 3.082,
+   "yield_closing_ref_10y_pct": 3.087
+  },
+  {
+   "date": "2025-06-09",
+   "yield_indicative_10y_pct": 3.173,
+   "yield_closing_ref_10y_pct": 3.158
+  },
+  {
+   "date": "2025-06-10",
+   "yield_indicative_10y_pct": 3.137,
+   "yield_closing_ref_10y_pct": 3.128
+  },
+  {
+   "date": "2025-06-11",
+   "yield_indicative_10y_pct": 3.153,
+   "yield_closing_ref_10y_pct": 3.164
+  },
+  {
+   "date": "2025-06-12",
+   "yield_indicative_10y_pct": 3.1,
+   "yield_closing_ref_10y_pct": 3.092
+  },
+  {
+   "date": "2025-06-13",
+   "yield_indicative_10y_pct": 3.043,
+   "yield_closing_ref_10y_pct": 3.026
+  },
+  {
+   "date": "2025-06-16",
+   "yield_indicative_10y_pct": 3.056,
+   "yield_closing_ref_10y_pct": 3.075
+  },
+  {
+   "date": "2025-06-17",
+   "yield_indicative_10y_pct": 3.062,
+   "yield_closing_ref_10y_pct": 3.062
+  },
+  {
+   "date": "2025-06-18",
+   "yield_indicative_10y_pct": 3.046,
+   "yield_closing_ref_10y_pct": 3.034
+  },
+  {
+   "date": "2025-06-19",
+   "yield_indicative_10y_pct": 3.011,
+   "yield_closing_ref_10y_pct": 3.02
+  },
+  {
+   "date": "2025-06-20",
+   "yield_indicative_10y_pct": 3.027,
+   "yield_closing_ref_10y_pct": 3.026
+  },
+  {
+   "date": "2025-06-23",
+   "yield_indicative_10y_pct": 3.016,
+   "yield_closing_ref_10y_pct": 3.016
+  },
+  {
+   "date": "2025-06-24",
+   "yield_indicative_10y_pct": 2.966,
+   "yield_closing_ref_10y_pct": 2.963
+  },
+  {
+   "date": "2025-06-25",
+   "yield_indicative_10y_pct": 2.957,
+   "yield_closing_ref_10y_pct": 2.973
+  },
+  {
+   "date": "2025-06-26",
+   "yield_indicative_10y_pct": 2.974,
+   "yield_closing_ref_10y_pct": 2.974
+  },
+  {
+   "date": "2025-06-27",
+   "yield_indicative_10y_pct": 2.956,
+   "yield_closing_ref_10y_pct": 2.909
+  },
+  {
+   "date": "2025-06-30",
+   "yield_indicative_10y_pct": 2.898,
+   "yield_closing_ref_10y_pct": 2.881
+  },
+  {
+   "date": "2025-07-02",
+   "yield_indicative_10y_pct": 2.91,
+   "yield_closing_ref_10y_pct": 2.918
+  },
+  {
+   "date": "2025-07-03",
+   "yield_indicative_10y_pct": 2.899,
+   "yield_closing_ref_10y_pct": 2.881
+  },
+  {
+   "date": "2025-07-04",
+   "yield_indicative_10y_pct": 2.96,
+   "yield_closing_ref_10y_pct": 2.968
+  },
+  {
+   "date": "2025-07-07",
+   "yield_indicative_10y_pct": 2.959,
+   "yield_closing_ref_10y_pct": 2.971
+  },
+  {
+   "date": "2025-07-08",
+   "yield_indicative_10y_pct": 2.995,
+   "yield_closing_ref_10y_pct": 3.0
+  },
+  {
+   "date": "2025-07-09",
+   "yield_indicative_10y_pct": 3.002,
+   "yield_closing_ref_10y_pct": 3.006
+  },
+  {
+   "date": "2025-07-10",
+   "yield_indicative_10y_pct": 2.962,
+   "yield_closing_ref_10y_pct": 2.96
+  },
+  {
+   "date": "2025-07-11",
+   "yield_indicative_10y_pct": 2.973,
+   "yield_closing_ref_10y_pct": 3.008
+  },
+  {
+   "date": "2025-07-14",
+   "yield_indicative_10y_pct": 3.058,
+   "yield_closing_ref_10y_pct": 3.072
+  },
+  {
+   "date": "2025-07-15",
+   "yield_indicative_10y_pct": 3.081,
+   "yield_closing_ref_10y_pct": 3.081
+  },
+  {
+   "date": "2025-07-16",
+   "yield_indicative_10y_pct": 3.113,
+   "yield_closing_ref_10y_pct": 3.146
+  },
+  {
+   "date": "2025-07-17",
+   "yield_indicative_10y_pct": 3.136,
+   "yield_closing_ref_10y_pct": 3.157
+  },
+  {
+   "date": "2025-07-18",
+   "yield_indicative_10y_pct": 3.088,
+   "yield_closing_ref_10y_pct": 3.076
+  },
+  {
+   "date": "2025-07-21",
+   "yield_indicative_10y_pct": 3.048,
+   "yield_closing_ref_10y_pct": 3.046
+  },
+  {
+   "date": "2025-07-22",
+   "yield_indicative_10y_pct": 3.063,
+   "yield_closing_ref_10y_pct": 3.09
+  },
+  {
+   "date": "2025-07-23",
+   "yield_indicative_10y_pct": 3.042,
+   "yield_closing_ref_10y_pct": 3.082
+  },
+  {
+   "date": "2025-07-24",
+   "yield_indicative_10y_pct": 3.078,
+   "yield_closing_ref_10y_pct": 3.077
+  },
+  {
+   "date": "2025-07-25",
+   "yield_indicative_10y_pct": 3.067,
+   "yield_closing_ref_10y_pct": 3.093
+  },
+  {
+   "date": "2025-07-28",
+   "yield_indicative_10y_pct": 3.075,
+   "yield_closing_ref_10y_pct": 3.033
+  },
+  {
+   "date": "2025-07-29",
+   "yield_indicative_10y_pct": 3.047,
+   "yield_closing_ref_10y_pct": 3.038
+  },
+  {
+   "date": "2025-07-30",
+   "yield_indicative_10y_pct": 2.984,
+   "yield_closing_ref_10y_pct": 2.987
+  },
+  {
+   "date": "2025-07-31",
+   "yield_indicative_10y_pct": 2.998,
+   "yield_closing_ref_10y_pct": 2.996
+  },
+  {
+   "date": "2025-08-01",
+   "yield_indicative_10y_pct": 3.019,
+   "yield_closing_ref_10y_pct": 3.007
+  },
+  {
+   "date": "2025-08-04",
+   "yield_indicative_10y_pct": 2.952,
+   "yield_closing_ref_10y_pct": 2.949
+  },
+  {
+   "date": "2025-08-06",
+   "yield_indicative_10y_pct": 2.947,
+   "yield_closing_ref_10y_pct": 2.944
+  },
+  {
+   "date": "2025-08-07",
+   "yield_indicative_10y_pct": 2.954,
+   "yield_closing_ref_10y_pct": 2.948
+  },
+  {
+   "date": "2025-08-08",
+   "yield_indicative_10y_pct": 2.964,
+   "yield_closing_ref_10y_pct": 2.927
+  },
+  {
+   "date": "2025-08-11",
+   "yield_indicative_10y_pct": 2.952,
+   "yield_closing_ref_10y_pct": 2.941
+  },
+  {
+   "date": "2025-08-12",
+   "yield_indicative_10y_pct": 2.962,
+   "yield_closing_ref_10y_pct": 2.944
+  },
+  {
+   "date": "2025-08-13",
+   "yield_indicative_10y_pct": 2.978,
+   "yield_closing_ref_10y_pct": 2.948
+  },
+  {
+   "date": "2025-08-14",
+   "yield_indicative_10y_pct": 2.938,
+   "yield_closing_ref_10y_pct": 2.918
+  },
+  {
+   "date": "2025-08-15",
+   "yield_indicative_10y_pct": 2.967,
+   "yield_closing_ref_10y_pct": 2.985
+  },
+  {
+   "date": "2025-08-18",
+   "yield_indicative_10y_pct": 2.981,
+   "yield_closing_ref_10y_pct": 2.983
+  },
+  {
+   "date": "2025-08-19",
+   "yield_indicative_10y_pct": 3.051,
+   "yield_closing_ref_10y_pct": 3.054
+  },
+  {
+   "date": "2025-08-20",
+   "yield_indicative_10y_pct": 3.052,
+   "yield_closing_ref_10y_pct": 3.029
+  },
+  {
+   "date": "2025-08-21",
+   "yield_indicative_10y_pct": 3.014,
+   "yield_closing_ref_10y_pct": 3.01
+  },
+  {
+   "date": "2025-08-22",
+   "yield_indicative_10y_pct": 3.031,
+   "yield_closing_ref_10y_pct": 3.022
+  },
+  {
+   "date": "2025-08-25",
+   "yield_indicative_10y_pct": 3.0,
+   "yield_closing_ref_10y_pct": 3.0
+  },
+  {
+   "date": "2025-08-26",
+   "yield_indicative_10y_pct": 3.031,
+   "yield_closing_ref_10y_pct": 3.028
+  },
+  {
+   "date": "2025-08-27",
+   "yield_indicative_10y_pct": 3.059,
+   "yield_closing_ref_10y_pct": 3.067
+  },
+  {
+   "date": "2025-08-28",
+   "yield_indicative_10y_pct": 3.013,
+   "yield_closing_ref_10y_pct": 2.989
+  },
+  {
+   "date": "2025-08-29",
+   "yield_indicative_10y_pct": 3.006,
+   "yield_closing_ref_10y_pct": 3.003
+  },
+  {
+   "date": "2025-09-01",
+   "yield_indicative_10y_pct": 3.026,
+   "yield_closing_ref_10y_pct": 3.002
+  },
+  {
+   "date": "2025-09-02",
+   "yield_indicative_10y_pct": 3.008,
+   "yield_closing_ref_10y_pct": 3.0
+  },
+  {
+   "date": "2025-09-03",
+   "yield_indicative_10y_pct": 3.007,
+   "yield_closing_ref_10y_pct": 3.016
+  },
+  {
+   "date": "2025-09-04",
+   "yield_indicative_10y_pct": 2.984,
+   "yield_closing_ref_10y_pct": 3.002
+  },
+  {
+   "date": "2025-09-05",
+   "yield_indicative_10y_pct": 2.993,
+   "yield_closing_ref_10y_pct": 3.0
+  },
+  {
+   "date": "2025-09-09",
+   "yield_indicative_10y_pct": 2.934,
+   "yield_closing_ref_10y_pct": 2.957
+  },
+  {
+   "date": "2025-09-10",
+   "yield_indicative_10y_pct": 2.987,
+   "yield_closing_ref_10y_pct": 2.996
+  },
+  {
+   "date": "2025-09-11",
+   "yield_indicative_10y_pct": 2.985,
+   "yield_closing_ref_10y_pct": 2.953
+  },
+  {
+   "date": "2025-09-12",
+   "yield_indicative_10y_pct": 2.968,
+   "yield_closing_ref_10y_pct": 2.966
+  },
+  {
+   "date": "2025-09-15",
+   "yield_indicative_10y_pct": 3.014,
+   "yield_closing_ref_10y_pct": 3.029
+  },
+  {
+   "date": "2025-09-16",
+   "yield_indicative_10y_pct": 3.008,
+   "yield_closing_ref_10y_pct": 2.973
+  },
+  {
+   "date": "2025-09-17",
+   "yield_indicative_10y_pct": 2.98,
+   "yield_closing_ref_10y_pct": 2.951
+  },
+  {
+   "date": "2025-09-18",
+   "yield_indicative_10y_pct": 2.998,
+   "yield_closing_ref_10y_pct": 2.975
+  },
+  {
+   "date": "2025-09-19",
+   "yield_indicative_10y_pct": 3.035,
+   "yield_closing_ref_10y_pct": 3.036
+  },
+  {
+   "date": "2025-09-22",
+   "yield_indicative_10y_pct": 3.071,
+   "yield_closing_ref_10y_pct": 3.066
+  },
+  {
+   "date": "2025-09-25",
+   "yield_indicative_10y_pct": 3.032,
+   "yield_closing_ref_10y_pct": 3.006
+  },
+  {
+   "date": "2025-09-26",
+   "yield_indicative_10y_pct": 3.032,
+   "yield_closing_ref_10y_pct": 3.034
+  },
+  {
+   "date": "2025-09-29",
+   "yield_indicative_10y_pct": 3.005,
+   "yield_closing_ref_10y_pct": 3.005
+  },
+  {
+   "date": "2025-09-30",
+   "yield_indicative_10y_pct": 3.007,
+   "yield_closing_ref_10y_pct": 2.977
+  },
+  {
+   "date": "2025-10-02",
+   "yield_indicative_10y_pct": 2.964,
+   "yield_closing_ref_10y_pct": 2.981
+  },
+  {
+   "date": "2025-10-03",
+   "yield_indicative_10y_pct": 2.968,
+   "yield_closing_ref_10y_pct": 2.979
+  },
+  {
+   "date": "2025-10-06",
+   "yield_indicative_10y_pct": 3.024,
+   "yield_closing_ref_10y_pct": 3.032
+  },
+  {
+   "date": "2025-10-08",
+   "yield_indicative_10y_pct": 3.026,
+   "yield_closing_ref_10y_pct": 3.0
+  },
+  {
+   "date": "2025-10-09",
+   "yield_indicative_10y_pct": 2.982,
+   "yield_closing_ref_10y_pct": 2.977
+  },
+  {
+   "date": "2025-10-10",
+   "yield_indicative_10y_pct": 2.963,
+   "yield_closing_ref_10y_pct": 2.949
+  },
+  {
+   "date": "2025-10-13",
+   "yield_indicative_10y_pct": 2.92,
+   "yield_closing_ref_10y_pct": 2.917
+  },
+  {
+   "date": "2025-10-14",
+   "yield_indicative_10y_pct": 2.871,
+   "yield_closing_ref_10y_pct": 2.856
+  },
+  {
+   "date": "2025-10-15",
+   "yield_indicative_10y_pct": 2.882,
+   "yield_closing_ref_10y_pct": 2.863
+  },
+  {
+   "date": "2025-10-16",
+   "yield_indicative_10y_pct": 2.876,
+   "yield_closing_ref_10y_pct": 2.872
+  },
+  {
+   "date": "2025-10-17",
+   "yield_indicative_10y_pct": 2.796,
+   "yield_closing_ref_10y_pct": 2.788
+  },
+  {
+   "date": "2025-10-20",
+   "yield_indicative_10y_pct": 2.831,
+   "yield_closing_ref_10y_pct": 2.835
+  },
+  {
+   "date": "2025-10-21",
+   "yield_indicative_10y_pct": 2.796,
+   "yield_closing_ref_10y_pct": 2.785
+  },
+  {
+   "date": "2025-10-22",
+   "yield_indicative_10y_pct": 2.761,
+   "yield_closing_ref_10y_pct": 2.756
+  },
+  {
+   "date": "2025-10-23",
+   "yield_indicative_10y_pct": 2.765,
+   "yield_closing_ref_10y_pct": 2.783
+  },
+  {
+   "date": "2025-10-24",
+   "yield_indicative_10y_pct": 2.81,
+   "yield_closing_ref_10y_pct": 2.817
+  },
+  {
+   "date": "2025-10-27",
+   "yield_indicative_10y_pct": 2.855,
+   "yield_closing_ref_10y_pct": 2.851
+  },
+  {
+   "date": "2025-10-28",
+   "yield_indicative_10y_pct": 2.815,
+   "yield_closing_ref_10y_pct": 2.815
+  },
+  {
+   "date": "2025-10-30",
+   "yield_indicative_10y_pct": 2.857,
+   "yield_closing_ref_10y_pct": 2.872
+  },
+  {
+   "date": "2025-10-31",
+   "yield_indicative_10y_pct": 2.899,
+   "yield_closing_ref_10y_pct": 2.902
+  },
+  {
+   "date": "2025-11-03",
+   "yield_indicative_10y_pct": 2.895,
+   "yield_closing_ref_10y_pct": 2.888
+  },
+  {
+   "date": "2025-11-04",
+   "yield_indicative_10y_pct": 2.915577775,
+   "yield_closing_ref_10y_pct": 2.898
+  },
+  {
+   "date": "2025-11-05",
+   "yield_indicative_10y_pct": 2.881,
+   "yield_closing_ref_10y_pct": 2.883
+  },
+  {
+   "date": "2025-11-06",
+   "yield_indicative_10y_pct": 2.921,
+   "yield_closing_ref_10y_pct": 2.942
+  },
+  {
+   "date": "2025-11-07",
+   "yield_indicative_10y_pct": 2.905,
+   "yield_closing_ref_10y_pct": 2.909
+  },
+  {
+   "date": "2025-11-10",
+   "yield_indicative_10y_pct": 2.906,
+   "yield_closing_ref_10y_pct": 2.928
+  },
+  {
+   "date": "2025-11-11",
+   "yield_indicative_10y_pct": 2.92,
+   "yield_closing_ref_10y_pct": 2.925
+  },
+  {
+   "date": "2025-11-12",
+   "yield_indicative_10y_pct": 2.916,
+   "yield_closing_ref_10y_pct": 2.914
+  },
+  {
+   "date": "2025-11-13",
+   "yield_indicative_10y_pct": 2.89,
+   "yield_closing_ref_10y_pct": 2.893
+  },
+  {
+   "date": "2025-11-14",
+   "yield_indicative_10y_pct": 2.949,
+   "yield_closing_ref_10y_pct": 2.916
+  },
+  {
+   "date": "2025-11-17",
+   "yield_indicative_10y_pct": 2.948,
+   "yield_closing_ref_10y_pct": 2.952
+  },
+  {
+   "date": "2025-11-18",
+   "yield_indicative_10y_pct": 2.962,
+   "yield_closing_ref_10y_pct": 2.921
+  },
+  {
+   "date": "2025-11-19",
+   "yield_indicative_10y_pct": 2.924,
+   "yield_closing_ref_10y_pct": 2.942
+  },
+  {
+   "date": "2025-11-20",
+   "yield_indicative_10y_pct": 2.986,
+   "yield_closing_ref_10y_pct": 3.013
+  },
+  {
+   "date": "2025-11-21",
+   "yield_indicative_10y_pct": 3.011,
+   "yield_closing_ref_10y_pct": 3.011
+  },
+  {
+   "date": "2025-11-24",
+   "yield_indicative_10y_pct": 3.007,
+   "yield_closing_ref_10y_pct": 2.994
+  },
+  {
+   "date": "2025-11-25",
+   "yield_indicative_10y_pct": 3.001,
+   "yield_closing_ref_10y_pct": 3.0
+  },
+  {
+   "date": "2025-11-26",
+   "yield_indicative_10y_pct": 2.972,
+   "yield_closing_ref_10y_pct": 2.966
+  },
+  {
+   "date": "2025-11-27",
+   "yield_indicative_10y_pct": 2.968,
+   "yield_closing_ref_10y_pct": 2.968
+  },
+  {
+   "date": "2025-11-28",
+   "yield_indicative_10y_pct": 2.975,
+   "yield_closing_ref_10y_pct": 2.971
+  },
+  {
+   "date": "2025-12-01",
+   "yield_indicative_10y_pct": 2.967,
+   "yield_closing_ref_10y_pct": 2.964
+  },
+  {
+   "date": "2025-12-02",
+   "yield_indicative_10y_pct": 2.986,
+   "yield_closing_ref_10y_pct": 2.988
+  },
+  {
+   "date": "2025-12-03",
+   "yield_indicative_10y_pct": 2.995,
+   "yield_closing_ref_10y_pct": 2.998
+  },
+  {
+   "date": "2025-12-04",
+   "yield_indicative_10y_pct": 2.996,
+   "yield_closing_ref_10y_pct": 2.958
+  },
+  {
+   "date": "2025-12-05",
+   "yield_indicative_10y_pct": 2.976,
+   "yield_closing_ref_10y_pct": 2.933
+  },
+  {
+   "date": "2025-12-08",
+   "yield_indicative_10y_pct": 2.964,
+   "yield_closing_ref_10y_pct": 2.948
+  },
+  {
+   "date": "2025-12-09",
+   "yield_indicative_10y_pct": 2.966,
+   "yield_closing_ref_10y_pct": 2.979
+  },
+  {
+   "date": "2025-12-10",
+   "yield_indicative_10y_pct": 2.988,
+   "yield_closing_ref_10y_pct": 2.963
+  },
+  {
+   "date": "2025-12-11",
+   "yield_indicative_10y_pct": 2.934,
+   "yield_closing_ref_10y_pct": 2.928
+  },
+  {
+   "date": "2025-12-12",
+   "yield_indicative_10y_pct": 2.933,
+   "yield_closing_ref_10y_pct": 2.933
+  },
+  {
+   "date": "2025-12-15",
+   "yield_indicative_10y_pct": 2.959,
+   "yield_closing_ref_10y_pct": 2.967
+  },
+  {
+   "date": "2025-12-16",
+   "yield_indicative_10y_pct": 3.006,
+   "yield_closing_ref_10y_pct": 2.982
+  },
+  {
+   "date": "2025-12-17",
+   "yield_indicative_10y_pct": 3.0,
+   "yield_closing_ref_10y_pct": 3.0
+  },
+  {
+   "date": "2025-12-18",
+   "yield_indicative_10y_pct": 3.009,
+   "yield_closing_ref_10y_pct": 2.969
+  },
+  {
+   "date": "2025-12-19",
+   "yield_indicative_10y_pct": 2.962,
+   "yield_closing_ref_10y_pct": 3.0
+  },
+  {
+   "date": "2025-12-22",
+   "yield_indicative_10y_pct": 3.036,
+   "yield_closing_ref_10y_pct": 3.036
+  },
+  {
+   "date": "2025-12-23",
+   "yield_indicative_10y_pct": 3.065,
+   "yield_closing_ref_10y_pct": 3.058
+  },
+  {
+   "date": "2025-12-24",
+   "yield_indicative_10y_pct": 3.071,
+   "yield_closing_ref_10y_pct": 2.997
+  },
+  {
+   "date": "2025-12-29",
+   "yield_indicative_10y_pct": 2.979,
+   "yield_closing_ref_10y_pct": 2.967
+  },
+  {
+   "date": "2025-12-30",
+   "yield_indicative_10y_pct": 3.045,
+   "yield_closing_ref_10y_pct": 3.005
+  },
+  {
+   "date": "2025-12-31",
+   "yield_indicative_10y_pct": 3.043,
+   "yield_closing_ref_10y_pct": 3.043
+  },
+  {
+   "date": "2026-01-02",
+   "yield_indicative_10y_pct": 3.108,
+   "yield_closing_ref_10y_pct": 3.122
+  },
+  {
+   "date": "2026-01-05",
+   "yield_indicative_10y_pct": 3.126,
+   "yield_closing_ref_10y_pct": 3.126
+  },
+  {
+   "date": "2026-01-06",
+   "yield_indicative_10y_pct": 3.136,
+   "yield_closing_ref_10y_pct": 3.136
+  },
+  {
+   "date": "2026-01-07",
+   "yield_indicative_10y_pct": 3.115,
+   "yield_closing_ref_10y_pct": 3.124
+  },
+  {
+   "date": "2026-01-08",
+   "yield_indicative_10y_pct": 3.121,
+   "yield_closing_ref_10y_pct": 3.11
+  },
+  {
+   "date": "2026-01-09",
+   "yield_indicative_10y_pct": 3.149,
+   "yield_closing_ref_10y_pct": 3.156
+  },
+  {
+   "date": "2026-01-12",
+   "yield_indicative_10y_pct": 3.163,
+   "yield_closing_ref_10y_pct": 3.177
+  },
+  {
+   "date": "2026-01-13",
+   "yield_indicative_10y_pct": 3.175,
+   "yield_closing_ref_10y_pct": 3.193
+  },
+  {
+   "date": "2026-01-14",
+   "yield_indicative_10y_pct": 3.192,
+   "yield_closing_ref_10y_pct": 3.175
+  },
+  {
+   "date": "2026-01-15",
+   "yield_indicative_10y_pct": 3.184,
+   "yield_closing_ref_10y_pct": 3.181
+  },
+  {
+   "date": "2026-01-16",
+   "yield_indicative_10y_pct": 3.197,
+   "yield_closing_ref_10y_pct": 3.199
+  },
+  {
+   "date": "2026-01-19",
+   "yield_indicative_10y_pct": 3.216,
+   "yield_closing_ref_10y_pct": 3.225
+  },
+  {
+   "date": "2026-01-20",
+   "yield_indicative_10y_pct": 3.221,
+   "yield_closing_ref_10y_pct": 3.234
+  },
+  {
+   "date": "2026-01-21",
+   "yield_indicative_10y_pct": 3.232,
+   "yield_closing_ref_10y_pct": 3.234
+  },
+  {
+   "date": "2026-01-22",
+   "yield_indicative_10y_pct": 3.233,
+   "yield_closing_ref_10y_pct": 3.197
+  },
+  {
+   "date": "2026-01-23",
+   "yield_indicative_10y_pct": 3.179,
+   "yield_closing_ref_10y_pct": 3.179
+  },
+  {
+   "date": "2026-01-26",
+   "yield_indicative_10y_pct": 3.174,
+   "yield_closing_ref_10y_pct": 3.152
+  },
+  {
+   "date": "2026-01-27",
+   "yield_indicative_10y_pct": 3.157,
+   "yield_closing_ref_10y_pct": 3.167
+  },
+  {
+   "date": "2026-01-28",
+   "yield_indicative_10y_pct": 3.156,
+   "yield_closing_ref_10y_pct": 3.143
+  },
+  {
+   "date": "2026-01-29",
+   "yield_indicative_10y_pct": 3.155,
+   "yield_closing_ref_10y_pct": 3.151
+  },
+  {
+   "date": "2026-01-30",
+   "yield_indicative_10y_pct": 3.133,
+   "yield_closing_ref_10y_pct": 3.134
+  },
+  {
+   "date": "2026-02-02",
+   "yield_indicative_10y_pct": 3.127,
+   "yield_closing_ref_10y_pct": 3.097
+  },
+  {
+   "date": "2026-02-03",
+   "yield_indicative_10y_pct": 3.128,
+   "yield_closing_ref_10y_pct": 3.133
+  },
+  {
+   "date": "2026-02-04",
+   "yield_indicative_10y_pct": 3.125,
+   "yield_closing_ref_10y_pct": 3.123
+  },
+  {
+   "date": "2026-02-05",
+   "yield_indicative_10y_pct": 3.122,
+   "yield_closing_ref_10y_pct": 3.117
+  },
+  {
+   "date": "2026-02-06",
+   "yield_indicative_10y_pct": 3.054,
+   "yield_closing_ref_10y_pct": 3.038
+  },
+  {
+   "date": "2026-02-09",
+   "yield_indicative_10y_pct": 3.034,
+   "yield_closing_ref_10y_pct": 3.043
+  },
+  {
+   "date": "2026-02-10",
+   "yield_indicative_10y_pct": 3.017,
+   "yield_closing_ref_10y_pct": 2.984
+  },
+  {
+   "date": "2026-02-11",
+   "yield_indicative_10y_pct": 2.95,
+   "yield_closing_ref_10y_pct": 2.947
+  },
+  {
+   "date": "2026-02-12",
+   "yield_indicative_10y_pct": 2.947,
+   "yield_closing_ref_10y_pct": 2.941
+  },
+  {
+   "date": "2026-02-13",
+   "yield_indicative_10y_pct": 2.901,
+   "yield_closing_ref_10y_pct": 2.909
+  },
+  {
+   "date": "2026-02-16",
+   "yield_indicative_10y_pct": 2.879,
+   "yield_closing_ref_10y_pct": 2.879
+  },
+  {
+   "date": "2026-02-20",
+   "yield_indicative_10y_pct": 2.892,
+   "yield_closing_ref_10y_pct": 2.874
+  },
+  {
+   "date": "2026-02-23",
+   "yield_indicative_10y_pct": 2.864,
+   "yield_closing_ref_10y_pct": 2.84
+  },
+  {
+   "date": "2026-02-24",
+   "yield_indicative_10y_pct": 2.803,
+   "yield_closing_ref_10y_pct": 2.792
+  },
+  {
+   "date": "2026-02-25",
+   "yield_indicative_10y_pct": 2.802,
+   "yield_closing_ref_10y_pct": 2.807
+  },
+  {
+   "date": "2026-02-26",
+   "yield_indicative_10y_pct": 2.826,
+   "yield_closing_ref_10y_pct": 2.816
+  },
+  {
+   "date": "2026-02-27",
+   "yield_indicative_10y_pct": 2.778,
+   "yield_closing_ref_10y_pct": 2.762
+  },
+  {
+   "date": "2026-03-02",
+   "yield_indicative_10y_pct": 2.718,
+   "yield_closing_ref_10y_pct": 2.705
+  },
+  {
+   "date": "2026-03-03",
+   "yield_indicative_10y_pct": 2.768,
+   "yield_closing_ref_10y_pct": 2.785
+  },
+  {
+   "date": "2026-03-04",
+   "yield_indicative_10y_pct": 2.772,
+   "yield_closing_ref_10y_pct": 2.772
+  },
+  {
+   "date": "2026-03-05",
+   "yield_indicative_10y_pct": 2.76,
+   "yield_closing_ref_10y_pct": 2.766
+  },
+  {
+   "date": "2026-03-06",
+   "yield_indicative_10y_pct": 2.773,
+   "yield_closing_ref_10y_pct": 2.77
+  },
+  {
+   "date": "2026-03-09",
+   "yield_indicative_10y_pct": 2.827,
+   "yield_closing_ref_10y_pct": 2.8
+  },
+  {
+   "date": "2026-03-10",
+   "yield_indicative_10y_pct": 2.778,
+   "yield_closing_ref_10y_pct": 2.756
+  },
+  {
+   "date": "2026-03-11",
+   "yield_indicative_10y_pct": 2.756,
+   "yield_closing_ref_10y_pct": 2.765
+  },
+  {
+   "date": "2026-03-12",
+   "yield_indicative_10y_pct": 2.794,
+   "yield_closing_ref_10y_pct": 2.789
+  },
+  {
+   "date": "2026-03-13",
+   "yield_indicative_10y_pct": 2.794,
+   "yield_closing_ref_10y_pct": 2.798
+  },
+  {
+   "date": "2026-03-16",
+   "yield_indicative_10y_pct": 2.756,
+   "yield_closing_ref_10y_pct": 2.757
+  },
+  {
+   "date": "2026-03-17",
+   "yield_indicative_10y_pct": 2.733,
+   "yield_closing_ref_10y_pct": 2.75
+  },
+  {
+   "date": "2026-03-18",
+   "yield_indicative_10y_pct": 2.74,
+   "yield_closing_ref_10y_pct": 2.746
+  },
+  {
+   "date": "2026-03-19",
+   "yield_indicative_10y_pct": 2.793,
+   "yield_closing_ref_10y_pct": 2.793
+  },
+  {
+   "date": "2026-03-20",
+   "yield_indicative_10y_pct": 2.792,
+   "yield_closing_ref_10y_pct": 2.809
+  },
+  {
+   "date": "2026-03-23",
+   "yield_indicative_10y_pct": 2.874,
+   "yield_closing_ref_10y_pct": 2.892
+  },
+  {
+   "date": "2026-03-24",
+   "yield_indicative_10y_pct": 2.871,
+   "yield_closing_ref_10y_pct": 2.871
+  },
+  {
+   "date": "2026-03-25",
+   "yield_indicative_10y_pct": 2.86,
+   "yield_closing_ref_10y_pct": 2.87
+  },
+  {
+   "date": "2026-03-26",
+   "yield_indicative_10y_pct": 2.882,
+   "yield_closing_ref_10y_pct": 2.891
+  },
+  {
+   "date": "2026-03-27",
+   "yield_indicative_10y_pct": 2.883,
+   "yield_closing_ref_10y_pct": 2.882
+  },
+  {
+   "date": "2026-03-30",
+   "yield_indicative_10y_pct": 2.871,
+   "yield_closing_ref_10y_pct": 2.87
+  },
+  {
+   "date": "2026-03-31",
+   "yield_indicative_10y_pct": 2.838,
+   "yield_closing_ref_10y_pct": 2.84
+  },
+  {
+   "date": "2026-04-01",
+   "yield_indicative_10y_pct": 2.822,
+   "yield_closing_ref_10y_pct": 2.822
+  },
+  {
+   "date": "2026-04-02",
+   "yield_indicative_10y_pct": 2.879,
+   "yield_closing_ref_10y_pct": 2.884
+  },
+  {
+   "date": "2026-04-08",
+   "yield_indicative_10y_pct": 2.822,
+   "yield_closing_ref_10y_pct": 2.84
+  },
+  {
+   "date": "2026-04-09",
+   "yield_indicative_10y_pct": 2.863,
+   "yield_closing_ref_10y_pct": 2.865
+  },
+  {
+   "date": "2026-04-10",
+   "yield_indicative_10y_pct": 2.864,
+   "yield_closing_ref_10y_pct": 2.874
+  },
+  {
+   "date": "2026-04-13",
+   "yield_indicative_10y_pct": 2.915,
+   "yield_closing_ref_10y_pct": 2.905
+  },
+  {
+   "date": "2026-04-14",
+   "yield_indicative_10y_pct": 2.87,
+   "yield_closing_ref_10y_pct": 2.845
+  },
+  {
+   "date": "2026-04-15",
+   "yield_indicative_10y_pct": 2.835,
+   "yield_closing_ref_10y_pct": 2.833
+  },
+  {
+   "date": "2026-04-16",
+   "yield_indicative_10y_pct": 2.864,
+   "yield_closing_ref_10y_pct": 2.871
+  },
+  {
+   "date": "2026-04-17",
+   "yield_indicative_10y_pct": 2.888,
+   "yield_closing_ref_10y_pct": 2.875
+  },
+  {
+   "date": "2026-04-20",
+   "yield_indicative_10y_pct": 2.847,
+   "yield_closing_ref_10y_pct": 2.844
+  },
+  {
+   "date": "2026-04-21",
+   "yield_indicative_10y_pct": 2.837,
+   "yield_closing_ref_10y_pct": 2.835
+  },
+  {
+   "date": "2026-04-22",
+   "yield_indicative_10y_pct": 2.868,
+   "yield_closing_ref_10y_pct": 2.872
+  },
+  {
+   "date": "2026-04-23",
+   "yield_indicative_10y_pct": 2.865,
+   "yield_closing_ref_10y_pct": 2.887
+  },
+  {
+   "date": "2026-04-24",
+   "yield_indicative_10y_pct": 2.889,
+   "yield_closing_ref_10y_pct": 2.899
+  },
+  {
+   "date": "2026-04-27",
+   "yield_indicative_10y_pct": 2.887,
+   "yield_closing_ref_10y_pct": 2.887
+  },
+  {
+   "date": "2026-04-28",
+   "yield_indicative_10y_pct": 2.894,
+   "yield_closing_ref_10y_pct": 2.92
+  },
+  {
+   "date": "2026-04-29",
+   "yield_indicative_10y_pct": 2.905,
+   "yield_closing_ref_10y_pct": 2.905
+  },
+  {
+   "date": "2026-04-30",
+   "yield_indicative_10y_pct": 2.94,
+   "yield_closing_ref_10y_pct": 2.944
+  },
+  {
+   "date": "2026-05-04",
+   "yield_indicative_10y_pct": 2.903,
+   "yield_closing_ref_10y_pct": 2.928
+  },
+  {
+   "date": "2026-05-05",
+   "yield_indicative_10y_pct": 2.964,
+   "yield_closing_ref_10y_pct": 2.956
+  },
+  {
+   "date": "2026-05-06",
+   "yield_indicative_10y_pct": 2.946,
+   "yield_closing_ref_10y_pct": 2.936
+  },
+  {
+   "date": "2026-05-07",
+   "yield_indicative_10y_pct": 2.914,
+   "yield_closing_ref_10y_pct": 2.913
+  },
+  {
+   "date": "2026-05-08",
+   "yield_indicative_10y_pct": 2.954,
+   "yield_closing_ref_10y_pct": 2.973
+  },
+  {
+   "date": "2026-05-11",
+   "yield_indicative_10y_pct": 2.971,
+   "yield_closing_ref_10y_pct": 2.989
+  },
+  {
+   "date": "2026-05-12",
+   "yield_indicative_10y_pct": 3.016,
+   "yield_closing_ref_10y_pct": 3.032
+  },
+  {
+   "date": "2026-05-13",
+   "yield_indicative_10y_pct": 3.048,
+   "yield_closing_ref_10y_pct": 3.051
+  },
+  {
+   "date": "2026-05-14",
+   "yield_indicative_10y_pct": 3.036,
+   "yield_closing_ref_10y_pct": 3.037
+  },
+  {
+   "date": "2026-05-15",
+   "yield_indicative_10y_pct": 3.048,
+   "yield_closing_ref_10y_pct": 3.094
+  },
+  {
+   "date": "2026-05-18",
+   "yield_indicative_10y_pct": 3.166,
+   "yield_closing_ref_10y_pct": 3.185
+  },
+  {
+   "date": "2026-05-19",
+   "yield_indicative_10y_pct": 3.161,
+   "yield_closing_ref_10y_pct": 3.183
+  },
+  {
+   "date": "2026-05-20",
+   "yield_indicative_10y_pct": 3.221,
+   "yield_closing_ref_10y_pct": 3.259
+  },
+  {
+   "date": "2026-05-21",
+   "yield_indicative_10y_pct": 3.205,
+   "yield_closing_ref_10y_pct": 3.22
+  },
+  {
+   "date": "2026-05-22",
+   "yield_indicative_10y_pct": 3.201,
+   "yield_closing_ref_10y_pct": 3.201
+  },
+  {
+   "date": "2026-05-26",
+   "yield_indicative_10y_pct": 3.191,
+   "yield_closing_ref_10y_pct": 3.192
+  },
+  {
+   "date": "2026-05-27",
+   "yield_indicative_10y_pct": 3.177,
+   "yield_closing_ref_10y_pct": 3.169
+  },
+  {
+   "date": "2026-05-28",
+   "yield_indicative_10y_pct": 3.187,
+   "yield_closing_ref_10y_pct": 3.219
+  },
+  {
+   "date": "2026-05-29",
+   "yield_indicative_10y_pct": 3.21,
+   "yield_closing_ref_10y_pct": 3.215
+  },
+  {
+   "date": "2026-06-01",
+   "yield_indicative_10y_pct": 3.218,
+   "yield_closing_ref_10y_pct": 3.218
+  },
+  {
+   "date": "2026-06-02",
+   "yield_indicative_10y_pct": 3.222,
+   "yield_closing_ref_10y_pct": 3.213
+  },
+  {
+   "date": "2026-06-03",
+   "yield_indicative_10y_pct": 3.234,
+   "yield_closing_ref_10y_pct": 3.244
+  },
+  {
+   "date": "2026-06-04",
+   "yield_indicative_10y_pct": 3.254,
+   "yield_closing_ref_10y_pct": 3.254
+  },
+  {
+   "date": "2026-06-05",
+   "yield_indicative_10y_pct": 3.248,
+   "yield_closing_ref_10y_pct": 3.249
+  },
+  {
+   "date": "2026-06-08",
+   "yield_indicative_10y_pct": 3.297,
+   "yield_closing_ref_10y_pct": 3.329
+  },
+  {
+   "date": "2026-06-09",
+   "yield_indicative_10y_pct": 3.309,
+   "yield_closing_ref_10y_pct": 3.296
+  },
+  {
+   "date": "2026-06-10",
+   "yield_indicative_10y_pct": 3.291,
+   "yield_closing_ref_10y_pct": 3.279
+  },
+  {
+   "date": "2026-06-11",
+   "yield_indicative_10y_pct": 3.295,
+   "yield_closing_ref_10y_pct": 3.294
+  },
+  {
+   "date": "2026-06-12",
+   "yield_indicative_10y_pct": 3.234,
+   "yield_closing_ref_10y_pct": 3.263
+  },
+  {
+   "date": "2026-06-15",
+   "yield_indicative_10y_pct": 3.241,
+   "yield_closing_ref_10y_pct": 3.261
+  },
+  {
+   "date": "2026-06-16",
+   "yield_indicative_10y_pct": 3.278,
+   "yield_closing_ref_10y_pct": 3.287
+  },
+  {
+   "date": "2026-06-17",
+   "yield_indicative_10y_pct": 3.271,
+   "yield_closing_ref_10y_pct": 3.271
+  },
+  {
+   "date": "2026-06-18",
+   "yield_indicative_10y_pct": 3.283,
+   "yield_closing_ref_10y_pct": 3.286
+  },
+  {
+   "date": "2026-06-22",
+   "yield_indicative_10y_pct": 3.299,
+   "yield_closing_ref_10y_pct": 3.317
+  },
+  {
+   "date": "2026-06-23",
+   "yield_indicative_10y_pct": 3.357,
+   "yield_closing_ref_10y_pct": 3.352
+  },
+  {
+   "date": "2026-06-24",
+   "yield_indicative_10y_pct": 3.36,
+   "yield_closing_ref_10y_pct": 3.328
+  },
+  {
+   "date": "2026-06-25",
+   "yield_indicative_10y_pct": 3.256,
+   "yield_closing_ref_10y_pct": 3.272
+  },
+  {
+   "date": "2026-06-26",
+   "yield_indicative_10y_pct": 3.244,
+   "yield_closing_ref_10y_pct": 3.256
+  },
+  {
+   "date": "2026-06-29",
+   "yield_indicative_10y_pct": 3.262,
+   "yield_closing_ref_10y_pct": 3.26
+  },
+  {
+   "date": "2026-06-30",
+   "yield_indicative_10y_pct": 3.25,
+   "yield_closing_ref_10y_pct": 3.232
+  },
+  {
+   "date": "2026-07-02",
+   "yield_indicative_10y_pct": 3.287,
+   "yield_closing_ref_10y_pct": 3.3
+  },
+  {
+   "date": "2026-07-03",
+   "yield_indicative_10y_pct": 3.29,
+   "yield_closing_ref_10y_pct": 3.301
+  },
+  {
+   "date": "2026-07-06",
+   "yield_indicative_10y_pct": 3.285,
+   "yield_closing_ref_10y_pct": 3.285
+  },
+  {
+   "date": "2026-07-07",
+   "yield_indicative_10y_pct": 3.285,
+   "yield_closing_ref_10y_pct": 3.285
+  },
+  {
+   "date": "2026-07-08",
+   "yield_indicative_10y_pct": 3.37,
+   "yield_closing_ref_10y_pct": 3.332
+  },
+  {
+   "date": "2026-07-09",
+   "yield_indicative_10y_pct": 3.344,
+   "yield_closing_ref_10y_pct": 3.351
+  },
+  {
+   "date": "2026-07-10",
+   "yield_indicative_10y_pct": 3.327,
+   "yield_closing_ref_10y_pct": 3.314
+  },
+  {
+   "date": "2026-07-13",
+   "yield_indicative_10y_pct": 3.361,
+   "yield_closing_ref_10y_pct": 3.37
+  },
+  {
+   "date": "2026-07-14",
+   "yield_indicative_10y_pct": 3.398,
+   "yield_closing_ref_10y_pct": 3.425
+  },
+  {
+   "date": "2026-07-15",
+   "yield_indicative_10y_pct": 3.427,
+   "yield_closing_ref_10y_pct": 3.427
+  },
+  {
+   "date": "2026-07-16",
+   "yield_indicative_10y_pct": 3.391,
+   "yield_closing_ref_10y_pct": 3.389
+  },
+  {
+   "date": "2026-07-17",
+   "yield_indicative_10y_pct": 3.385,
+   "yield_closing_ref_10y_pct": 3.407
+  },
+  {
+   "date": "2026-07-20",
+   "yield_indicative_10y_pct": 3.422,
+   "yield_closing_ref_10y_pct": 3.425
+  },
+  {
+   "date": "2026-07-21",
+   "yield_indicative_10y_pct": 3.44,
+   "yield_closing_ref_10y_pct": 3.44
+  },
+  {
+   "date": "2026-07-22",
+   "yield_indicative_10y_pct": 3.416,
+   "yield_closing_ref_10y_pct": 3.471
+  },
+  {
+   "date": "2026-07-23",
+   "yield_indicative_10y_pct": 3.475,
+   "yield_closing_ref_10y_pct": 3.486
+  },
+  {
+   "date": "2026-07-24",
+   "yield_indicative_10y_pct": 3.489,
+   "yield_closing_ref_10y_pct": 3.495
+  },
+  {
+   "date": "2026-07-27",
+   "yield_indicative_10y_pct": 3.438,
+   "yield_closing_ref_10y_pct": 3.444
+  },
+  {
+   "date": "2026-07-28",
+   "yield_indicative_10y_pct": 3.436,
+   "yield_closing_ref_10y_pct": 3.438
+  },
+  {
+   "date": "2026-07-29",
+   "yield_indicative_10y_pct": 3.426,
+   "yield_closing_ref_10y_pct": 3.424
+  },
+  {
+   "date": "2026-07-30",
+   "yield_indicative_10y_pct": 3.481,
+   "yield_closing_ref_10y_pct": 3.471
+  },
+  {
+   "date": "2026-07-31",
+   "yield_indicative_10y_pct": 3.447,
+   "yield_closing_ref_10y_pct": 3.446
+  },
+  {
+   "date": "2026-08-03",
+   "yield_indicative_10y_pct": 3.478,
+   "yield_closing_ref_10y_pct": 3.485
+  },
+  {
+   "date": "2026-08-04",
+   "yield_indicative_10y_pct": 3.467,
+   "yield_closing_ref_10y_pct": 3.466
+  },
+  {
+   "date": "2026-08-05",
+   "yield_indicative_10y_pct": 3.428,
+   "yield_closing_ref_10y_pct": 3.438
+  },
+  {
+   "date": "2026-08-06",
+   "yield_indicative_10y_pct": 3.459,
+   "yield_closing_ref_10y_pct": 3.463
+  },
+  {
+   "date": "2026-08-07",
+   "yield_indicative_10y_pct": 3.494,
+   "yield_closing_ref_10y_pct": 3.509
+  },
+  {
+   "date": "2026-08-10",
+   "yield_indicative_10y_pct": 3.501,
+   "yield_closing_ref_10y_pct": 3.508
+  },
+  {
+   "date": "2026-08-11",
+   "yield_indicative_10y_pct": 3.533,
+   "yield_closing_ref_10y_pct": 3.55
+  },
+  {
+   "date": "2026-08-12",
+   "yield_indicative_10y_pct": 3.525,
+   "yield_closing_ref_10y_pct": 3.525
+  },
+  {
+   "date": "2026-08-13",
+   "yield_indicative_10y_pct": 3.533,
+   "yield_closing_ref_10y_pct": 3.529
+  },
+  {
+   "date": "2026-08-14",
+   "yield_indicative_10y_pct": 3.518,
+   "yield_closing_ref_10y_pct": 3.51
+  },
+  {
+   "date": "2026-08-17",
+   "yield_indicative_10y_pct": 3.53,
+   "yield_closing_ref_10y_pct": 3.532
+  },
+  {
+   "date": "2026-08-18",
+   "yield_indicative_10y_pct": 3.54,
+   "yield_closing_ref_10y_pct": 3.543
+  },
+  {
+   "date": "2026-08-19",
+   "yield_indicative_10y_pct": 3.516,
+   "yield_closing_ref_10y_pct": 3.51
+  },
+  {
+   "date": "2026-08-20",
+   "yield_indicative_10y_pct": 3.483,
+   "yield_closing_ref_10y_pct": 3.475
+  },
+  {
+   "date": "2026-08-21",
+   "yield_indicative_10y_pct": 3.472,
+   "yield_closing_ref_10y_pct": 3.471
+  },
+  {
+   "date": "2026-08-24",
+   "yield_indicative_10y_pct": 3.488,
+   "yield_closing_ref_10y_pct": 3.488
+  },
+  {
+   "date": "2026-08-25",
+   "yield_indicative_10y_pct": 3.495,
+   "yield_closing_ref_10y_pct": 3.495
+  },
+  {
+   "date": "2026-08-26",
+   "yield_indicative_10y_pct": 3.442,
+   "yield_closing_ref_10y_pct": 3.44
+  },
+  {
+   "date": "2026-08-27",
+   "yield_indicative_10y_pct": 3.427,
+   "yield_closing_ref_10y_pct": 3.426
+  },
+  {
+   "date": "2026-08-28",
+   "yield_indicative_10y_pct": 3.481,
+   "yield_closing_ref_10y_pct": 3.496
+  },
+  {
+   "date": "2026-08-31",
+   "yield_indicative_10y_pct": 3.516,
+   "yield_closing_ref_10y_pct": 3.505
+  },
+  {
+   "date": "2026-09-01",
+   "yield_indicative_10y_pct": 3.544,
+   "yield_closing_ref_10y_pct": 3.544
+  },
+  {
+   "date": "2026-09-02",
+   "yield_indicative_10y_pct": 3.539,
+   "yield_closing_ref_10y_pct": 3.538
+  },
+  {
+   "date": "2026-09-03",
+   "yield_indicative_10y_pct": 3.518,
+   "yield_closing_ref_10y_pct": 3.517
+  },
+  {
+   "date": "2026-09-04",
+   "yield_indicative_10y_pct": 3.518,
+   "yield_closing_ref_10y_pct": 3.523
+  },
+  {
+   "date": "2026-09-07",
+   "yield_indicative_10y_pct": 3.538,
+   "yield_closing_ref_10y_pct": 3.544
+  },
+  {
+   "date": "2026-09-08",
+   "yield_indicative_10y_pct": 3.538,
+   "yield_closing_ref_10y_pct": 3.538
+  },
+  {
+   "date": "2026-09-09",
+   "yield_indicative_10y_pct": 3.529,
+   "yield_closing_ref_10y_pct": 3.527
+  },
+  {
+   "date": "2026-09-10",
+   "yield_indicative_10y_pct": 3.547,
+   "yield_closing_ref_10y_pct": 3.547
+  },
+  {
+   "date": "2026-09-11",
+   "yield_indicative_10y_pct": 3.61,
+   "yield_closing_ref_10y_pct": 3.627
+  },
+  {
+   "date": "2026-09-14",
+   "yield_indicative_10y_pct": 3.661,
+   "yield_closing_ref_10y_pct": 3.682
+  },
+  {
+   "date": "2026-09-15",
+   "yield_indicative_10y_pct": 3.717,
+   "yield_closing_ref_10y_pct": 3.735
+  },
+  {
+   "date": "2026-09-16",
+   "yield_indicative_10y_pct": 3.706,
+   "yield_closing_ref_10y_pct": 3.706
+  },
+  {
+   "date": "2026-09-17",
+   "yield_indicative_10y_pct": 3.696,
+   "yield_closing_ref_10y_pct": 3.75
+  },
+  {
+   "date": "2026-09-18",
+   "yield_indicative_10y_pct": 3.72,
+   "yield_closing_ref_10y_pct": 3.719
+  },
+  {
+   "date": "2026-09-21",
+   "yield_indicative_10y_pct": 3.739,
+   "yield_closing_ref_10y_pct": 3.741
+  },
+  {
+   "date": "2026-09-22",
+   "yield_indicative_10y_pct": 3.721,
+   "yield_closing_ref_10y_pct": 3.733
+  },
+  {
+   "date": "2026-09-23",
+   "yield_indicative_10y_pct": 3.741,
+   "yield_closing_ref_10y_pct": 3.786
+  },
+  {
+   "date": "2026-09-24",
+   "yield_indicative_10y_pct": 3.895,
+   "yield_closing_ref_10y_pct": 3.904
+  },
+  {
+   "date": "2026-09-25",
+   "yield_indicative_10y_pct": 3.935,
+   "yield_closing_ref_10y_pct": 3.963
+  },
+  {
+   "date": "2026-09-28",
+   "yield_indicative_10y_pct": 3.967,
+   "yield_closing_ref_10y_pct": 3.969
+  },
+  {
+   "date": "2026-09-29",
+   "yield_indicative_10y_pct": 4.009,
+   "yield_closing_ref_10y_pct": 4.01
+  },
+  {
+   "date": "2026-09-30",
+   "yield_indicative_10y_pct": 3.987,
+   "yield_closing_ref_10y_pct": 4.022
+  },
+  {
+   "date": "2026-10-02",
+   "yield_indicative_10y_pct": 4.041,
+   "yield_closing_ref_10y_pct": 4.021
+  },
+  {
+   "date": "2026-10-05",
+   "yield_indicative_10y_pct": 4.006,
+   "yield_closing_ref_10y_pct": 4.005
+  },
+  {
+   "date": "2026-10-06",
+   "yield_indicative_10y_pct": 4.046,
+   "yield_closing_ref_10y_pct": 4.048
+  },
+  {
+   "date": "2026-10-07",
+   "yield_indicative_10y_pct": 4.032,
+   "yield_closing_ref_10y_pct": 4.045
+  },
+  {
+   "date": "2026-10-08",
+   "yield_indicative_10y_pct": 4.03,
+   "yield_closing_ref_10y_pct": 4.055
+  },
+  {
+   "date": "2026-10-09",
+   "yield_indicative_10y_pct": 3.997,
+   "yield_closing_ref_10y_pct": 3.996
+  },
+  {
+   "date": "2026-10-12",
+   "yield_indicative_10y_pct": 3.981,
+   "yield_closing_ref_10y_pct": 3.981
+  },
+  {
+   "date": "2026-10-13",
+   "yield_indicative_10y_pct": 4.01,
+   "yield_closing_ref_10y_pct": 3.954
+  },
+  {
+   "date": "2026-10-14",
+   "yield_indicative_10y_pct": 3.986,
+   "yield_closing_ref_10y_pct": 4.019
+  },
+  {
+   "date": "2026-10-15",
+   "yield_indicative_10y_pct": 3.947,
+   "yield_closing_ref_10y_pct": 3.996
+  },
+  {
+   "date": "2026-10-16",
+   "yield_indicative_10y_pct": 3.97,
+   "yield_closing_ref_10y_pct": 3.994
+  },
+  {
+   "date": "2026-10-20",
+   "yield_indicative_10y_pct": 4.04,
+   "yield_closing_ref_10y_pct": 4.045
+  },
+  {
+   "date": "2026-10-21",
+   "yield_indicative_10y_pct": 4.046,
+   "yield_closing_ref_10y_pct": 4.081
+  },
+  {
+   "date": "2026-10-22",
+   "yield_indicative_10y_pct": 4.053,
+   "yield_closing_ref_10y_pct": 4.049
+  },
+  {
+   "date": "2026-10-23",
+   "yield_indicative_10y_pct": 3.961,
+   "yield_closing_ref_10y_pct": 3.942
+  },
+  {
+   "date": "2026-10-26",
+   "yield_indicative_10y_pct": 3.931,
+   "yield_closing_ref_10y_pct": 3.929
+  },
+  {
+   "date": "2026-10-27",
+   "yield_indicative_10y_pct": 3.936,
+   "yield_closing_ref_10y_pct": 3.936
+  },
+  {
+   "date": "2026-10-28",
+   "yield_indicative_10y_pct": 3.941,
+   "yield_closing_ref_10y_pct": 3.954
+  },
+  {
+   "date": "2026-10-29",
+   "yield_indicative_10y_pct": 3.933,
+   "yield_closing_ref_10y_pct": 3.933
+  },
+  {
+   "date": "2026-10-30",
+   "yield_indicative_10y_pct": 3.838,
+   "yield_closing_ref_10y_pct": 3.84
+  },
+  {
+   "date": "2026-11-02",
+   "yield_indicative_10y_pct": 3.84,
+   "yield_closing_ref_10y_pct": 3.818
+  },
+  {
+   "date": "2026-11-03",
+   "yield_indicative_10y_pct": 3.821,
+   "yield_closing_ref_10y_pct": 3.802
+  },
+  {
+   "date": "2026-11-04",
+   "yield_indicative_10y_pct": 3.768,
+   "yield_closing_ref_10y_pct": 3.762
+  },
+  {
+   "date": "2026-11-05",
+   "yield_indicative_10y_pct": 3.699,
+   "yield_closing_ref_10y_pct": 3.695
+  },
+  {
+   "date": "2026-11-06",
+   "yield_indicative_10y_pct": 3.671,
+   "yield_closing_ref_10y_pct": 3.664
+  },
+  {
+   "date": "2026-11-09",
+   "yield_indicative_10y_pct": 3.695,
+   "yield_closing_ref_10y_pct": 3.686
+  },
+  {
+   "date": "2026-11-10",
+   "yield_indicative_10y_pct": 3.698,
+   "yield_closing_ref_10y_pct": 3.684
+  },
+  {
+   "date": "2026-11-11",
+   "yield_indicative_10y_pct": 3.788,
+   "yield_closing_ref_10y_pct": 3.822
+  },
+  {
+   "date": "2026-11-12",
+   "yield_indicative_10y_pct": 3.82,
+   "yield_closing_ref_10y_pct": 3.835
+  },
+  {
+   "date": "2026-11-13",
+   "yield_indicative_10y_pct": 3.954,
+   "yield_closing_ref_10y_pct": 3.952
+  },
+  {
+   "date": "2026-11-16",
+   "yield_indicative_10y_pct": 3.949,
+   "yield_closing_ref_10y_pct": 3.954
+  },
+  {
+   "date": "2026-11-17",
+   "yield_indicative_10y_pct": 3.944,
+   "yield_closing_ref_10y_pct": 3.909
+  },
+  {
+   "date": "2026-11-18",
+   "yield_indicative_10y_pct": 3.902,
+   "yield_closing_ref_10y_pct": 3.913
+  },
+  {
+   "date": "2026-11-19",
+   "yield_indicative_10y_pct": 3.893,
+   "yield_closing_ref_10y_pct": 3.911
+  },
+  {
+   "date": "2026-11-20",
+   "yield_indicative_10y_pct": 3.866,
+   "yield_closing_ref_10y_pct": 3.856
+  },
+  {
+   "date": "2026-11-23",
+   "yield_indicative_10y_pct": 3.808,
+   "yield_closing_ref_10y_pct": 3.818
+  },
+  {
+   "date": "2026-11-24",
+   "yield_indicative_10y_pct": 3.827,
+   "yield_closing_ref_10y_pct": 3.812
+  },
+  {
+   "date": "2026-11-25",
+   "yield_indicative_10y_pct": 3.798,
+   "yield_closing_ref_10y_pct": 3.753
+  },
+  {
+   "date": "2026-11-26",
+   "yield_indicative_10y_pct": 3.773,
+   "yield_closing_ref_10y_pct": 3.791
+  },
+  {
+   "date": "2026-11-27",
+   "yield_indicative_10y_pct": 3.82,
+   "yield_closing_ref_10y_pct": 3.838
+  },
+  {
+   "date": "2026-11-30",
+   "yield_indicative_10y_pct": 3.85,
+   "yield_closing_ref_10y_pct": 3.839
+  }
+ ],
+ "hsi_daily_closes_2y": [
+  {
+   "date": "2024-12-31",
+   "close": 20059.95
+  },
+  {
+   "date": "2025-01-02",
+   "close": 19623.32
+  },
+  {
+   "date": "2025-01-03",
+   "close": 19760.27
+  },
+  {
+   "date": "2025-01-06",
+   "close": 19688.29
+  },
+  {
+   "date": "2025-01-07",
+   "close": 19447.58
+  },
+  {
+   "date": "2025-01-08",
+   "close": 19279.84
+  },
+  {
+   "date": "2025-01-09",
+   "close": 19240.89
+  },
+  {
+   "date": "2025-01-10",
+   "close": 19064.29
+  },
+  {
+   "date": "2025-01-13",
+   "close": 18874.14
+  },
+  {
+   "date": "2025-01-14",
+   "close": 19219.78
+  },
+  {
+   "date": "2025-01-15",
+   "close": 19286.07
+  },
+  {
+   "date": "2025-01-16",
+   "close": 19522.89
+  },
+  {
+   "date": "2025-01-17",
+   "close": 19584.06
+  },
+  {
+   "date": "2025-01-20",
+   "close": 19925.81
+  },
+  {
+   "date": "2025-01-21",
+   "close": 20106.55
+  },
+  {
+   "date": "2025-01-22",
+   "close": 19778.77
+  },
+  {
+   "date": "2025-01-23",
+   "close": 19700.56
+  },
+  {
+   "date": "2025-01-24",
+   "close": 20066.19
+  },
+  {
+   "date": "2025-01-27",
+   "close": 20197.77
+  },
+  {
+   "date": "2025-01-28",
+   "close": 20225.11
+  },
+  {
+   "date": "2025-02-03",
+   "close": 20217.26
+  },
+  {
+   "date": "2025-02-04",
+   "close": 20789.96
+  },
+  {
+   "date": "2025-02-05",
+   "close": 20597.09
+  },
+  {
+   "date": "2025-02-06",
+   "close": 20891.62
+  },
+  {
+   "date": "2025-02-07",
+   "close": 21133.54
+  },
+  {
+   "date": "2025-02-10",
+   "close": 21521.98
+  },
+  {
+   "date": "2025-02-11",
+   "close": 21294.86
+  },
+  {
+   "date": "2025-02-12",
+   "close": 21857.92
+  },
+  {
+   "date": "2025-02-13",
+   "close": 21814.37
+  },
+  {
+   "date": "2025-02-14",
+   "close": 22620.33
+  },
+  {
+   "date": "2025-02-17",
+   "close": 22616.23
+  },
+  {
+   "date": "2025-02-18",
+   "close": 22976.81
+  },
+  {
+   "date": "2025-02-19",
+   "close": 22944.24
+  },
+  {
+   "date": "2025-02-20",
+   "close": 22576.98
+  },
+  {
+   "date": "2025-02-21",
+   "close": 23477.92
+  },
+  {
+   "date": "2025-02-24",
+   "close": 23341.61
+  },
+  {
+   "date": "2025-02-25",
+   "close": 23034.02
+  },
+  {
+   "date": "2025-02-26",
+   "close": 23787.93
+  },
+  {
+   "date": "2025-02-27",
+   "close": 23718.29
+  },
+  {
+   "date": "2025-02-28",
+   "close": 22941.32
+  },
+  {
+   "date": "2025-03-03",
+   "close": 23006.27
+  },
+  {
+   "date": "2025-03-04",
+   "close": 22941.77
+  },
+  {
+   "date": "2025-03-05",
+   "close": 23594.21
+  },
+  {
+   "date": "2025-03-06",
+   "close": 24369.71
+  },
+  {
+   "date": "2025-03-07",
+   "close": 24231.3
+  },
+  {
+   "date": "2025-03-10",
+   "close": 23783.49
+  },
+  {
+   "date": "2025-03-11",
+   "close": 23782.14
+  },
+  {
+   "date": "2025-03-12",
+   "close": 23600.31
+  },
+  {
+   "date": "2025-03-13",
+   "close": 23462.65
+  },
+  {
+   "date": "2025-03-14",
+   "close": 23959.98
+  },
+  {
+   "date": "2025-03-17",
+   "close": 24145.57
+  },
+  {
+   "date": "2025-03-18",
+   "close": 24740.57
+  },
+  {
+   "date": "2025-03-19",
+   "close": 24771.14
+  },
+  {
+   "date": "2025-03-20",
+   "close": 24219.95
+  },
+  {
+   "date": "2025-03-21",
+   "close": 23689.72
+  },
+  {
+   "date": "2025-03-24",
+   "close": 23905.56
+  },
+  {
+   "date": "2025-03-25",
+   "close": 23344.25
+  },
+  {
+   "date": "2025-03-26",
+   "close": 23483.32
+  },
+  {
+   "date": "2025-03-27",
+   "close": 23578.8
+  },
+  {
+   "date": "2025-03-28",
+   "close": 23426.6
+  },
+  {
+   "date": "2025-03-31",
+   "close": 23119.58
+  },
+  {
+   "date": "2025-04-01",
+   "close": 23206.84
+  },
+  {
+   "date": "2025-04-02",
+   "close": 23202.53
+  },
+  {
+   "date": "2025-04-03",
+   "close": 22849.81
+  },
+  {
+   "date": "2025-04-07",
+   "close": 19828.3
+  },
+  {
+   "date": "2025-04-08",
+   "close": 20127.68
+  },
+  {
+   "date": "2025-04-09",
+   "close": 20264.49
+  },
+  {
+   "date": "2025-04-10",
+   "close": 20681.78
+  },
+  {
+   "date": "2025-04-11",
+   "close": 20914.69
+  },
+  {
+   "date": "2025-04-14",
+   "close": 21417.4
+  },
+  {
+   "date": "2025-04-15",
+   "close": 21466.27
+  },
+  {
+   "date": "2025-04-16",
+   "close": 21056.98
+  },
+  {
+   "date": "2025-04-17",
+   "close": 21395.14
+  },
+  {
+   "date": "2025-04-22",
+   "close": 21562.32
+  },
+  {
+   "date": "2025-04-23",
+   "close": 22072.62
+  },
+  {
+   "date": "2025-04-24",
+   "close": 21909.76
+  },
+  {
+   "date": "2025-04-25",
+   "close": 21980.74
+  },
+  {
+   "date": "2025-04-28",
+   "close": 21971.96
+  },
+  {
+   "date": "2025-04-29",
+   "close": 22008.11
+  },
+  {
+   "date": "2025-04-30",
+   "close": 22119.41
+  },
+  {
+   "date": "2025-05-02",
+   "close": 22504.68
+  },
+  {
+   "date": "2025-05-06",
+   "close": 22662.71
+  },
+  {
+   "date": "2025-05-07",
+   "close": 22691.88
+  },
+  {
+   "date": "2025-05-08",
+   "close": 22775.92
+  },
+  {
+   "date": "2025-05-09",
+   "close": 22867.74
+  },
+  {
+   "date": "2025-05-12",
+   "close": 23549.46
+  },
+  {
+   "date": "2025-05-13",
+   "close": 23108.27
+  },
+  {
+   "date": "2025-05-14",
+   "close": 23640.65
+  },
+  {
+   "date": "2025-05-15",
+   "close": 23453.16
+  },
+  {
+   "date": "2025-05-16",
+   "close": 23345.05
+  },
+  {
+   "date": "2025-05-19",
+   "close": 23332.72
+  },
+  {
+   "date": "2025-05-20",
+   "close": 23681.48
+  },
+  {
+   "date": "2025-05-21",
+   "close": 23827.78
+  },
+  {
+   "date": "2025-05-22",
+   "close": 23544.31
+  },
+  {
+   "date": "2025-05-23",
+   "close": 23601.26
+  },
+  {
+   "date": "2025-05-26",
+   "close": 23282.33
+  },
+  {
+   "date": "2025-05-27",
+   "close": 23381.99
+  },
+  {
+   "date": "2025-05-28",
+   "close": 23258.31
+  },
+  {
+   "date": "2025-05-29",
+   "close": 23573.38
+  },
+  {
+   "date": "2025-05-30",
+   "close": 23289.77
+  },
+  {
+   "date": "2025-06-02",
+   "close": 23157.97
+  },
+  {
+   "date": "2025-06-03",
+   "close": 23512.49
+  },
+  {
+   "date": "2025-06-04",
+   "close": 23654.03
+  },
+  {
+   "date": "2025-06-05",
+   "close": 23906.97
+  },
+  {
+   "date": "2025-06-06",
+   "close": 23792.54
+  },
+  {
+   "date": "2025-06-09",
+   "close": 24181.43
+  },
+  {
+   "date": "2025-06-10",
+   "close": 24162.87
+  },
+  {
+   "date": "2025-06-11",
+   "close": 24366.94
+  },
+  {
+   "date": "2025-06-12",
+   "close": 24035.38
+  },
+  {
+   "date": "2025-06-13",
+   "close": 23892.56
+  },
+  {
+   "date": "2025-06-16",
+   "close": 24060.99
+  },
+  {
+   "date": "2025-06-17",
+   "close": 23980.3
+  },
+  {
+   "date": "2025-06-18",
+   "close": 23710.69
+  },
+  {
+   "date": "2025-06-19",
+   "close": 23237.74
+  },
+  {
+   "date": "2025-06-20",
+   "close": 23530.48
+  },
+  {
+   "date": "2025-06-23",
+   "close": 23689.13
+  },
+  {
+   "date": "2025-06-24",
+   "close": 24177.07
+  },
+  {
+   "date": "2025-06-25",
+   "close": 24474.67
+  },
+  {
+   "date": "2025-06-26",
+   "close": 24325.4
+  },
+  {
+   "date": "2025-06-27",
+   "close": 24284.15
+  },
+  {
+   "date": "2025-06-30",
+   "close": 24072.28
+  },
+  {
+   "date": "2025-07-02",
+   "close": 24221.41
+  },
+  {
+   "date": "2025-07-03",
+   "close": 24069.94
+  },
+  {
+   "date": "2025-07-04",
+   "close": 23916.06
+  },
+  {
+   "date": "2025-07-07",
+   "close": 23887.83
+  },
+  {
+   "date": "2025-07-08",
+   "close": 24148.07
+  },
+  {
+   "date": "2025-07-09",
+   "close": 23892.32
+  },
+  {
+   "date": "2025-07-10",
+   "close": 24028.37
+  },
+  {
+   "date": "2025-07-11",
+   "close": 24139.57
+  },
+  {
+   "date": "2025-07-14",
+   "close": 24203.32
+  },
+  {
+   "date": "2025-07-15",
+   "close": 24590.12
+  },
+  {
+   "date": "2025-07-16",
+   "close": 24517.76
+  },
+  {
+   "date": "2025-07-17",
+   "close": 24498.95
+  },
+  {
+   "date": "2025-07-18",
+   "close": 24825.66
+  },
+  {
+   "date": "2025-07-21",
+   "close": 24994.14
+  },
+  {
+   "date": "2025-07-22",
+   "close": 25130.03
+  },
+  {
+   "date": "2025-07-23",
+   "close": 25538.07
+  },
+  {
+   "date": "2025-07-24",
+   "close": 25667.18
+  },
+  {
+   "date": "2025-07-25",
+   "close": 25388.35
+  },
+  {
+   "date": "2025-07-28",
+   "close": 25562.13
+  },
+  {
+   "date": "2025-07-29",
+   "close": 25524.45
+  },
+  {
+   "date": "2025-07-30",
+   "close": 25176.93
+  },
+  {
+   "date": "2025-07-31",
+   "close": 24773.33
+  },
+  {
+   "date": "2025-08-01",
+   "close": 24507.81
+  },
+  {
+   "date": "2025-08-04",
+   "close": 24733.45
+  },
+  {
+   "date": "2025-08-05",
+   "close": 24902.53
+  },
+  {
+   "date": "2025-08-06",
+   "close": 24910.63
+  },
+  {
+   "date": "2025-08-07",
+   "close": 25081.63
+  },
+  {
+   "date": "2025-08-08",
+   "close": 24858.82
+  },
+  {
+   "date": "2025-08-11",
+   "close": 24906.81
+  },
+  {
+   "date": "2025-08-12",
+   "close": 24969.68
+  },
+  {
+   "date": "2025-08-13",
+   "close": 25613.67
+  },
+  {
+   "date": "2025-08-14",
+   "close": 25519.32
+  },
+  {
+   "date": "2025-08-15",
+   "close": 25270.07
+  },
+  {
+   "date": "2025-08-18",
+   "close": 25176.85
+  },
+  {
+   "date": "2025-08-19",
+   "close": 25122.9
+  },
+  {
+   "date": "2025-08-20",
+   "close": 25165.94
+  },
+  {
+   "date": "2025-08-21",
+   "close": 25104.61
+  },
+  {
+   "date": "2025-08-22",
+   "close": 25339.14
+  },
+  {
+   "date": "2025-08-25",
+   "close": 25829.91
+  },
+  {
+   "date": "2025-08-26",
+   "close": 25524.92
+  },
+  {
+   "date": "2025-08-27",
+   "close": 25201.76
+  },
+  {
+   "date": "2025-08-28",
+   "close": 24998.82
+  },
+  {
+   "date": "2025-08-29",
+   "close": 25077.62
+  },
+  {
+   "date": "2025-09-01",
+   "close": 25617.42
+  },
+  {
+   "date": "2025-09-02",
+   "close": 25496.55
+  },
+  {
+   "date": "2025-09-03",
+   "close": 25343.43
+  },
+  {
+   "date": "2025-09-04",
+   "close": 25058.51
+  },
+  {
+   "date": "2025-09-05",
+   "close": 25417.98
+  },
+  {
+   "date": "2025-09-08",
+   "close": 25633.91
+  },
+  {
+   "date": "2025-09-09",
+   "close": 25938.13
+  },
+  {
+   "date": "2025-09-10",
+   "close": 26200.26
+  },
+  {
+   "date": "2025-09-11",
+   "close": 26086.32
+  },
+  {
+   "date": "2025-09-12",
+   "close": 26388.16
+  },
+  {
+   "date": "2025-09-15",
+   "close": 26446.56
+  },
+  {
+   "date": "2025-09-16",
+   "close": 26438.51
+  },
+  {
+   "date": "2025-09-17",
+   "close": 26908.39
+  },
+  {
+   "date": "2025-09-18",
+   "close": 26544.85
+  },
+  {
+   "date": "2025-09-19",
+   "close": 26545.1
+  },
+  {
+   "date": "2025-09-22",
+   "close": 26344.14
+  },
+  {
+   "date": "2025-09-23",
+   "close": 26159.12
+  },
+  {
+   "date": "2025-09-24",
+   "close": 26518.65
+  },
+  {
+   "date": "2025-09-25",
+   "close": 26484.68
+  },
+  {
+   "date": "2025-09-26",
+   "close": 26128.2
+  },
+  {
+   "date": "2025-09-29",
+   "close": 26622.88
+  },
+  {
+   "date": "2025-09-30",
+   "close": 26855.56
+  },
+  {
+   "date": "2025-10-02",
+   "close": 27287.12
+  },
+  {
+   "date": "2025-10-03",
+   "close": 27140.92
+  },
+  {
+   "date": "2025-10-06",
+   "close": 26957.77
+  },
+  {
+   "date": "2025-10-08",
+   "close": 26829.46
+  },
+  {
+   "date": "2025-10-09",
+   "close": 26752.59
+  },
+  {
+   "date": "2025-10-10",
+   "close": 26290.32
+  },
+  {
+   "date": "2025-10-13",
+   "close": 25889.48
+  },
+  {
+   "date": "2025-10-14",
+   "close": 25441.35
+  },
+  {
+   "date": "2025-10-15",
+   "close": 25910.6
+  },
+  {
+   "date": "2025-10-16",
+   "close": 25888.51
+  },
+  {
+   "date": "2025-10-17",
+   "close": 25247.1
+  },
+  {
+   "date": "2025-10-20",
+   "close": 25858.83
+  },
+  {
+   "date": "2025-10-21",
+   "close": 26027.55
+  },
+  {
+   "date": "2025-10-22",
+   "close": 25781.77
+  },
+  {
+   "date": "2025-10-23",
+   "close": 25967.98
+  },
+  {
+   "date": "2025-10-24",
+   "close": 26160.15
+  },
+  {
+   "date": "2025-10-27",
+   "close": 26433.7
+  },
+  {
+   "date": "2025-10-28",
+   "close": 26346.14
+  },
+  {
+   "date": "2025-10-30",
+   "close": 26282.69
+  },
+  {
+   "date": "2025-10-31",
+   "close": 25906.65
+  },
+  {
+   "date": "2025-11-03",
+   "close": 26158.36
+  },
+  {
+   "date": "2025-11-04",
+   "close": 25952.4
+  },
+  {
+   "date": "2025-11-05",
+   "close": 25935.41
+  },
+  {
+   "date": "2025-11-06",
+   "close": 26485.9
+  },
+  {
+   "date": "2025-11-07",
+   "close": 26241.83
+  },
+  {
+   "date": "2025-11-10",
+   "close": 26649.06
+  },
+  {
+   "date": "2025-11-11",
+   "close": 26696.41
+  },
+  {
+   "date": "2025-11-12",
+   "close": 26922.73
+  },
+  {
+   "date": "2025-11-13",
+   "close": 27073.03
+  },
+  {
+   "date": "2025-11-14",
+   "close": 26572.46
+  },
+  {
+   "date": "2025-11-17",
+   "close": 26384.28
+  },
+  {
+   "date": "2025-11-18",
+   "close": 25930.03
+  },
+  {
+   "date": "2025-11-19",
+   "close": 25830.65
+  },
+  {
+   "date": "2025-11-20",
+   "close": 25835.57
+  },
+  {
+   "date": "2025-11-21",
+   "close": 25220.02
+  },
+  {
+   "date": "2025-11-24",
+   "close": 25716.5
+  },
+  {
+   "date": "2025-11-25",
+   "close": 25894.55
+  },
+  {
+   "date": "2025-11-26",
+   "close": 25928.08
+  },
+  {
+   "date": "2025-11-27",
+   "close": 25945.93
+  },
+  {
+   "date": "2025-11-28",
+   "close": 25858.89
+  },
+  {
+   "date": "2025-12-01",
+   "close": 26033.26
+  },
+  {
+   "date": "2025-12-02",
+   "close": 26095.05
+  },
+  {
+   "date": "2025-12-03",
+   "close": 25760.73
+  },
+  {
+   "date": "2025-12-04",
+   "close": 25935.9
+  },
+  {
+   "date": "2025-12-05",
+   "close": 26085.08
+  },
+  {
+   "date": "2025-12-08",
+   "close": 25765.36
+  },
+  {
+   "date": "2025-12-09",
+   "close": 25434.23
+  },
+  {
+   "date": "2025-12-10",
+   "close": 25540.78
+  },
+  {
+   "date": "2025-12-11",
+   "close": 25530.51
+  },
+  {
+   "date": "2025-12-12",
+   "close": 25976.79
+  },
+  {
+   "date": "2025-12-15",
+   "close": 25628.88
+  },
+  {
+   "date": "2025-12-16",
+   "close": 25235.41
+  },
+  {
+   "date": "2025-12-17",
+   "close": 25468.78
+  },
+  {
+   "date": "2025-12-18",
+   "close": 25498.13
+  },
+  {
+   "date": "2025-12-19",
+   "close": 25690.53
+  },
+  {
+   "date": "2025-12-22",
+   "close": 25801.77
+  },
+  {
+   "date": "2025-12-23",
+   "close": 25774.14
+  },
+  {
+   "date": "2025-12-24",
+   "close": 25818.93
+  },
+  {
+   "date": "2025-12-29",
+   "close": 25635.23
+  },
+  {
+   "date": "2025-12-30",
+   "close": 25854.6
+  },
+  {
+   "date": "2025-12-31",
+   "close": 25630.54
+  },
+  {
+   "date": "2026-01-02",
+   "close": 26338.47
+  },
+  {
+   "date": "2026-01-05",
+   "close": 26347.24
+  },
+  {
+   "date": "2026-01-06",
+   "close": 26710.45
+  },
+  {
+   "date": "2026-01-07",
+   "close": 26458.95
+  },
+  {
+   "date": "2026-01-08",
+   "close": 26149.31
+  },
+  {
+   "date": "2026-01-09",
+   "close": 26231.79
+  },
+  {
+   "date": "2026-01-12",
+   "close": 26608.48
+  },
+  {
+   "date": "2026-01-13",
+   "close": 26848.47
+  },
+  {
+   "date": "2026-01-14",
+   "close": 26999.81
+  },
+  {
+   "date": "2026-01-15",
+   "close": 26923.62
+  },
+  {
+   "date": "2026-01-16",
+   "close": 26844.96
+  },
+  {
+   "date": "2026-01-19",
+   "close": 26563.9
+  },
+  {
+   "date": "2026-01-20",
+   "close": 26487.51
+  },
+  {
+   "date": "2026-01-21",
+   "close": 26585.06
+  },
+  {
+   "date": "2026-01-22",
+   "close": 26629.96
+  },
+  {
+   "date": "2026-01-23",
+   "close": 26749.51
+  },
+  {
+   "date": "2026-01-26",
+   "close": 26765.52
+  },
+  {
+   "date": "2026-01-27",
+   "close": 27126.95
+  },
+  {
+   "date": "2026-01-28",
+   "close": 27826.91
+  },
+  {
+   "date": "2026-01-29",
+   "close": 27968.09
+  },
+  {
+   "date": "2026-01-30",
+   "close": 27387.11
+  },
+  {
+   "date": "2026-02-02",
+   "close": 26775.57
+  },
+  {
+   "date": "2026-02-03",
+   "close": 26834.77
+  },
+  {
+   "date": "2026-02-04",
+   "close": 26847.32
+  },
+  {
+   "date": "2026-02-05",
+   "close": 26885.24
+  },
+  {
+   "date": "2026-02-06",
+   "close": 26559.95
+  },
+  {
+   "date": "2026-02-09",
+   "close": 27027.16
+  },
+  {
+   "date": "2026-02-10",
+   "close": 27183.15
+  },
+  {
+   "date": "2026-02-11",
+   "close": 27266.38
+  },
+  {
+   "date": "2026-02-12",
+   "close": 27032.54
+  },
+  {
+   "date": "2026-02-13",
+   "close": 26567.12
+  },
+  {
+   "date": "2026-02-16",
+   "close": 26705.94
+  },
+  {
+   "date": "2026-02-20",
+   "close": 26413.35
+  },
+  {
+   "date": "2026-02-23",
+   "close": 27081.91
+  },
+  {
+   "date": "2026-02-24",
+   "close": 26590.32
+  },
+  {
+   "date": "2026-02-25",
+   "close": 26765.72
+  },
+  {
+   "date": "2026-02-26",
+   "close": 26381.02
+  },
+  {
+   "date": "2026-02-27",
+   "close": 26630.54
+  },
+  {
+   "date": "2026-03-02",
+   "close": 26059.85
+  },
+  {
+   "date": "2026-03-03",
+   "close": 25768.08
+  },
+  {
+   "date": "2026-03-04",
+   "close": 25249.48
+  },
+  {
+   "date": "2026-03-05",
+   "close": 25321.34
+  },
+  {
+   "date": "2026-03-06",
+   "close": 25757.29
+  },
+  {
+   "date": "2026-03-09",
+   "close": 25408.46
+  },
+  {
+   "date": "2026-03-10",
+   "close": 25959.9
+  },
+  {
+   "date": "2026-03-11",
+   "close": 25898.76
+  },
+  {
+   "date": "2026-03-12",
+   "close": 25716.76
+  },
+  {
+   "date": "2026-03-13",
+   "close": 25465.6
+  },
+  {
+   "date": "2026-03-16",
+   "close": 25834.02
+  },
+  {
+   "date": "2026-03-17",
+   "close": 25868.54
+  },
+  {
+   "date": "2026-03-18",
+   "close": 26025.42
+  },
+  {
+   "date": "2026-03-19",
+   "close": 25500.58
+  },
+  {
+   "date": "2026-03-20",
+   "close": 25277.32
+  },
+  {
+   "date": "2026-03-23",
+   "close": 24382.47
+  },
+  {
+   "date": "2026-03-24",
+   "close": 25063.71
+  },
+  {
+   "date": "2026-03-25",
+   "close": 25335.95
+  },
+  {
+   "date": "2026-03-26",
+   "close": 24856.43
+  },
+  {
+   "date": "2026-03-27",
+   "close": 24951.88
+  },
+  {
+   "date": "2026-03-30",
+   "close": 24750.79
+  },
+  {
+   "date": "2026-03-31",
+   "close": 24788.14
+  },
+  {
+   "date": "2026-04-01",
+   "close": 25294.03
+  },
+  {
+   "date": "2026-04-02",
+   "close": 25116.53
+  },
+  {
+   "date": "2026-04-08",
+   "close": 25893.02
+  },
+  {
+   "date": "2026-04-09",
+   "close": 25752.4
+  },
+  {
+   "date": "2026-04-10",
+   "close": 25893.54
+  },
+  {
+   "date": "2026-04-13",
+   "close": 25660.85
+  },
+  {
+   "date": "2026-04-14",
+   "close": 25872.32
+  },
+  {
+   "date": "2026-04-15",
+   "close": 25947.32
+  },
+  {
+   "date": "2026-04-16",
+   "close": 26394.26
+  },
+  {
+   "date": "2026-04-17",
+   "close": 26160.33
+  },
+  {
+   "date": "2026-04-20",
+   "close": 26361.07
+  },
+  {
+   "date": "2026-04-21",
+   "close": 26487.48
+  },
+  {
+   "date": "2026-04-22",
+   "close": 26163.24
+  },
+  {
+   "date": "2026-04-23",
+   "close": 25915.2
+  },
+  {
+   "date": "2026-04-24",
+   "close": 25978.07
+  },
+  {
+   "date": "2026-04-27",
+   "close": 25925.65
+  },
+  {
+   "date": "2026-04-28",
+   "close": 25679.78
+  },
+  {
+   "date": "2026-04-29",
+   "close": 26111.84
+  },
+  {
+   "date": "2026-04-30",
+   "close": 25776.53
+  },
+  {
+   "date": "2026-05-04",
+   "close": 26095.88
+  },
+  {
+   "date": "2026-05-05",
+   "close": 25898.61
+  },
+  {
+   "date": "2026-05-06",
+   "close": 26213.78
+  },
+  {
+   "date": "2026-05-07",
+   "close": 26626.28
+  },
+  {
+   "date": "2026-05-08",
+   "close": 26393.71
+  },
+  {
+   "date": "2026-05-11",
+   "close": 26406.84
+  },
+  {
+   "date": "2026-05-12",
+   "close": 26347.91
+  },
+  {
+   "date": "2026-05-13",
+   "close": 26388.44
+  },
+  {
+   "date": "2026-05-14",
+   "close": 26389.04
+  },
+  {
+   "date": "2026-05-15",
+   "close": 25962.73
+  },
+  {
+   "date": "2026-05-18",
+   "close": 25675.18
+  },
+  {
+   "date": "2026-05-19",
+   "close": 25797.85
+  },
+  {
+   "date": "2026-05-20",
+   "close": 25651.12
+  },
+  {
+   "date": "2026-05-21",
+   "close": 25386.52
+  },
+  {
+   "date": "2026-05-22",
+   "close": 25606.03
+  },
+  {
+   "date": "2026-05-26",
+   "close": 25599.45
+  },
+  {
+   "date": "2026-05-27",
+   "close": 25328.23
+  },
+  {
+   "date": "2026-05-28",
+   "close": 25006.16
+  },
+  {
+   "date": "2026-05-29",
+   "close": 25182.39
+  },
+  {
+   "date": "2026-06-01",
+   "close": 25398.18
+  },
+  {
+   "date": "2026-06-02",
+   "close": 26038.32
+  },
+  {
+   "date": "2026-06-03",
+   "close": 25633.21
+  },
+  {
+   "date": "2026-06-04",
+   "close": 25253.4
+  },
+  {
+   "date": "2026-06-05",
+   "close": 24961.95
+  },
+  {
+   "date": "2026-06-08",
+   "close": 24657.06
+  },
+  {
+   "date": "2026-06-09",
+   "close": 24565.9
+  },
+  {
+   "date": "2026-06-10",
+   "close": 24407.96
+  },
+  {
+   "date": "2026-06-11",
+   "close": 24249.29
+  },
+  {
+   "date": "2026-06-12",
+   "close": 24718.1
+  },
+  {
+   "date": "2026-06-15",
+   "close": 24842.67
+  },
+  {
+   "date": "2026-06-16",
+   "close": 24493.95
+  },
+  {
+   "date": "2026-06-17",
+   "close": 24312.16
+  },
+  {
+   "date": "2026-06-18",
+   "close": 23924.81
+  },
+  {
+   "date": "2026-06-22",
+   "close": 23768.52
+  },
+  {
+   "date": "2026-06-23",
+   "close": 23336.28
+  },
+  {
+   "date": "2026-06-24",
+   "close": 23412.18
+  },
+  {
+   "date": "2026-06-25",
+   "close": 23076.91
+  },
+  {
+   "date": "2026-06-26",
+   "close": 22671.86
+  },
+  {
+   "date": "2026-06-29",
+   "close": 23026.68
+  },
+  {
+   "date": "2026-06-30",
+   "close": 22881.02
+  },
+  {
+   "date": "2026-07-02",
+   "close": 23055.03
+  },
+  {
+   "date": "2026-07-03",
+   "close": 23350.03
+  },
+  {
+   "date": "2026-07-06",
+   "close": 23616.32
+  },
+  {
+   "date": "2026-07-07",
+   "close": 23496.89
+  },
+  {
+   "date": "2026-07-08",
+   "close": 24199.46
+  },
+  {
+   "date": "2026-07-09",
+   "close": 24030.18
+  },
+  {
+   "date": "2026-07-10",
+   "close": 24175.12
+  },
+  {
+   "date": "2026-07-13",
+   "close": 24213.72
+  },
+  {
+   "date": "2026-07-14",
+   "close": 24340.73
+  },
+  {
+   "date": "2026-07-15",
+   "close": 24681.1
+  },
+  {
+   "date": "2026-07-16",
+   "close": 25008.6
+  },
+  {
+   "date": "2026-07-17",
+   "close": 24562.24
+  },
+  {
+   "date": "2026-07-20",
+   "close": 25143.05
+  },
+  {
+   "date": "2026-07-21",
+   "close": 25132.29
+  },
+  {
+   "date": "2026-07-22",
+   "close": 24892.66
+  },
+  {
+   "date": "2026-07-23",
+   "close": 25210.81
+  },
+  {
+   "date": "2026-07-24",
+   "close": 24963.23
+  },
+  {
+   "date": "2026-07-27",
+   "close": 25207.18
+  },
+  {
+   "date": "2026-07-28",
+   "close": 25310.85
+  },
+  {
+   "date": "2026-07-29",
+   "close": 25807.92
+  },
+  {
+   "date": "2026-07-30",
+   "close": 25858.88
+  },
+  {
+   "date": "2026-07-31",
+   "close": 25884.43
+  },
+  {
+   "date": "2026-08-03",
+   "close": 26009.4
+  },
+  {
+   "date": "2026-08-04",
+   "close": 25852.92
+  },
+  {
+   "date": "2026-08-05",
+   "close": 25915.82
+  },
+  {
+   "date": "2026-08-06",
+   "close": 25530.28
+  },
+  {
+   "date": "2026-08-07",
+   "close": 25668.03
+  },
+  {
+   "date": "2026-08-10",
+   "close": 25937.49
+  },
+  {
+   "date": "2026-08-11",
+   "close": 25652.82
+  },
+  {
+   "date": "2026-08-12",
+   "close": 25440.17
+  },
+  {
+   "date": "2026-08-13",
+   "close": 25396.51
+  },
+  {
+   "date": "2026-08-14",
+   "close": 25116.85
+  },
+  {
+   "date": "2026-08-17",
+   "close": 25453.23
+  },
+  {
+   "date": "2026-08-18",
+   "close": 25471.15
+  },
+  {
+   "date": "2026-08-19",
+   "close": 25495.07
+  },
+  {
+   "date": "2026-08-20",
+   "close": 25698.49
+  },
+  {
+   "date": "2026-08-21",
+   "close": 26009.46
+  },
+  {
+   "date": "2026-08-24",
+   "close": 25517.33
+  },
+  {
+   "date": "2026-08-25",
+   "close": 25511.1
+  },
+  {
+   "date": "2026-08-26",
+   "close": 25652.97
+  },
+  {
+   "date": "2026-08-27",
+   "close": 25565.74
+  },
+  {
+   "date": "2026-08-28",
+   "close": 25584.79
+  },
+  {
+   "date": "2026-08-31",
+   "close": 25566.99
+  },
+  {
+   "date": "2026-09-01",
+   "close": 25329.73
+  },
+  {
+   "date": "2026-09-02",
+   "close": 25311.21
+  },
+  {
+   "date": "2026-09-03",
+   "close": 25213.31
+  },
+  {
+   "date": "2026-09-04",
+   "close": 25650.87
+  },
+  {
+   "date": "2026-09-07",
+   "close": 25413.12
+  },
+  {
+   "date": "2026-09-08",
+   "close": 25317.18
+  },
+  {
+   "date": "2026-09-09",
+   "close": 25274.96
+  },
+  {
+   "date": "2026-09-10",
+   "close": 24954.47
+  },
+  {
+   "date": "2026-09-11",
+   "close": 24805.63
+  },
+  {
+   "date": "2026-09-14",
+   "close": 24917.6
+  },
+  {
+   "date": "2026-09-15",
+   "close": 24667.24
+  },
+  {
+   "date": "2026-09-16",
+   "close": 24713.78
+  },
+  {
+   "date": "2026-09-17",
+   "close": 24604.29
+  },
+  {
+   "date": "2026-09-18",
+   "close": 24750.78
+  },
+  {
+   "date": "2026-09-21",
+   "close": 25042.71
+  },
+  {
+   "date": "2026-09-22",
+   "close": 25087.75
+  },
+  {
+   "date": "2026-09-23",
+   "close": 24834.12
+  },
+  {
+   "date": "2026-09-24",
+   "close": 24761.13
+  },
+  {
+   "date": "2026-09-25",
+   "close": 24510.09
+  },
+  {
+   "date": "2026-09-28",
+   "close": 24642.51
+  },
+  {
+   "date": "2026-09-29",
+   "close": 24523.57
+  },
+  {
+   "date": "2026-09-30",
+   "close": 24613.27
+  },
+  {
+   "date": "2026-10-02",
+   "close": 23972.29
+  },
+  {
+   "date": "2026-10-05",
+   "close": 24040.34
+  },
+  {
+   "date": "2026-10-06",
+   "close": 24280.56
+  },
+  {
+   "date": "2026-10-07",
+   "close": 24130.5
+  },
+  {
+   "date": "2026-10-08",
+   "close": 23785.79
+  },
+  {
+   "date": "2026-10-09",
+   "close": 24211.35
+  },
+  {
+   "date": "2026-10-12",
+   "close": 24271.2
+  },
+  {
+   "date": "2026-10-13",
+   "close": 24345.22
+  },
+  {
+   "date": "2026-10-14",
+   "close": 24314.17
+  },
+  {
+   "date": "2026-10-15",
+   "close": 24062.72
+  },
+  {
+   "date": "2026-10-16",
+   "close": 24186.83
+  },
+  {
+   "date": "2026-10-20",
+   "close": 23867.74
+  },
+  {
+   "date": "2026-10-21",
+   "close": 23651.87
+  },
+  {
+   "date": "2026-10-22",
+   "close": 22934.68
+  },
+  {
+   "date": "2026-10-23",
+   "close": 23093.37
+  },
+  {
+   "date": "2026-10-26",
+   "close": 23211.81
+  },
+  {
+   "date": "2026-10-27",
+   "close": 23041.32
+  },
+  {
+   "date": "2026-10-28",
+   "close": 23094.83
+  },
+  {
+   "date": "2026-10-29",
+   "close": 22958.65
+  },
+  {
+   "date": "2026-10-30",
+   "close": 23294.42
+  },
+  {
+   "date": "2026-11-02",
+   "close": 23393.32
+  },
+  {
+   "date": "2026-11-03",
+   "close": 23525.97
+  },
+  {
+   "date": "2026-11-04",
+   "close": 23919.5
+  },
+  {
+   "date": "2026-11-05",
+   "close": 24796.98
+  },
+  {
+   "date": "2026-11-06",
+   "close": 24481.86
+  },
+  {
+   "date": "2026-11-09",
+   "close": 24448.95
+  },
+  {
+   "date": "2026-11-10",
+   "close": 24557.04
+  },
+  {
+   "date": "2026-11-11",
+   "close": 24315.92
+  },
+  {
+   "date": "2026-11-12",
+   "close": 24008.55
+  },
+  {
+   "date": "2026-11-13",
+   "close": 23637.6
+  },
+  {
+   "date": "2026-11-16",
+   "close": 23753.84
+  },
+  {
+   "date": "2026-11-17",
+   "close": 23508.17
+  },
+  {
+   "date": "2026-11-18",
+   "close": 23294.75
+  },
+  {
+   "date": "2026-11-19",
+   "close": 22841.62
+  },
+  {
+   "date": "2026-11-20",
+   "close": 22410.8
+  },
+  {
+   "date": "2026-11-23",
+   "close": 22383.74
+  },
+  {
+   "date": "2026-11-24",
+   "close": 22219.65
+  },
+  {
+   "date": "2026-11-25",
+   "close": 21966.01
+  },
+  {
+   "date": "2026-11-26",
+   "close": 22226.88
+  },
+  {
+   "date": "2026-11-27",
+   "close": 22694.77
+  },
+  {
+   "date": "2026-11-30",
+   "close": 22902.43
+  },
+  {
+   "date": "2026-12-01",
+   "close": 22800.89
+  },
+  {
+   "date": "2026-12-02",
+   "close": 22663.35
+  },
+  {
+   "date": "2026-12-03",
+   "close": 22536.62
+  },
+  {
+   "date": "2026-12-04",
+   "close": 22272.52
+  },
+  {
+   "date": "2026-12-07",
+   "close": 22351.86
+  },
+  {
+   "date": "2026-12-08",
+   "close": 22552.78
+  },
+  {
+   "date": "2026-12-09",
+   "close": 22443.29
+  },
+  {
+   "date": "2026-12-10",
+   "close": 22424.43
+  },
+  {
+   "date": "2026-12-11",
+   "close": 22227.41
+  },
+  {
+   "date": "2026-12-14",
+   "close": 22332.37
+  },
+  {
+   "date": "2026-12-15",
+   "close": 22126.36
+  },
+  {
+   "date": "2026-12-16",
+   "close": 21956.81
+  },
+  {
+   "date": "2026-12-17",
+   "close": 21872.67
+  },
+  {
+   "date": "2026-12-18",
+   "close": 22006.64
+  },
+  {
+   "date": "2026-12-21",
+   "close": 22214.8
+  },
+  {
+   "date": "2026-12-22",
+   "close": 22230.68
+  },
+  {
+   "date": "2026-12-23",
+   "close": 22593.49
+  },
+  {
+   "date": "2026-12-24",
+   "close": 22697.41
+  },
+  {
+   "date": "2026-12-28",
+   "close": 22383.55
+  },
+  {
+   "date": "2026-12-29",
+   "close": 22496.09
+  },
+  {
+   "date": "2026-12-30",
+   "close": 22723.81
+  }
+ ],
+ "hkma_api_crosscheck": {
+  "ibp_daily_endpoint": "https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/ibpgsbp/instit-bond-price-yield-daily-ibpgsbp-hkd?segment=Benchmark",
+  "ibp_daily_records": 410,
+  "ibp_daily_months_covered": [
+   "2024-10",
+   "2024-11",
+   "2024-12",
+   "2025-01",
+   "2025-02",
+   "2025-03",
+   "2025-04",
+   "2025-05",
+   "2025-06",
+   "2025-07",
+   "2025-08",
+   "2025-09",
+   "2025-10",
+   "2025-11",
+   "2025-12",
+   "2026-01",
+   "2026-02",
+   "2026-03",
+   "2026-04",
+   "2026-05",
+   "2026-06"
+  ],
+  "ibp_daily_caveat": "daily_figure truncated to yyyy-mm and records unsorted; API series stops at 2026-06, so latest daily yield cannot be read from this API alone. Excel Table 10.4.3.1 (same HKMA MSB Section 10.4.3) has full dates to 2026-11-30 and is used as primary.",
+  "ibp_periodaverage_latest": {
+   "period_average": "2026-06",
+   "ind_pricing_3y": 2.862,
+   "ind_pricing_5y": 2.881,
+   "ind_pricing_7y": 3.032,
+   "ind_pricing_10y": 3.272,
+   "ind_pricing_15y": 3.596,
+   "ind_pricing_20y": 3.999,
+   "closing_ref_rate_3y": 2.866,
+   "closing_ref_rate_5y": 2.888,
+   "closing_ref_rate_7y": 3.038,
+   "closing_ref_rate_10y": 3.274,
+   "closing_ref_rate_15y": 3.598,
+   "closing_ref_rate_20y": 3.969
+  },
+  "gov_bond_daily_endpoint": "https://api.hkma.gov.hk/public/market-data-and-statistics/monthly-statistical-bulletin/gov-bond/instit-bond-price-yield-daily?segment=Benchmark",
+  "gov_bond_daily_latest_date": "2026-11-30",
+  "gov_bond_10y_last_non_null": {
+   "date": "2025-01-14",
+   "closing_ref_rate_10y": 3.925
+  },
+  "gov_bond_caveat": "Old Government Bond Programme benchmark 10y null after 2025-01-14 (replaced by IBP/GSBP benchmarks).",
+  "hkma_economic_data_page_crosscheck": "Government bond yield - 10-year Nov/26 = 3.850% (matches Excel indicative 3.850 on 2026-11-30; closing ref 3.839)."
+ },
+ "pe_caveat": "HSI Co historical PE xlsx is MONTH-END weighted average PE, rolling 12 months only. Long history prepended from HSI Monthly Roundup PDFs (official archive from Dec-2019; overlap matches xlsx exactly) + HKMA API gov-bond daily benchmark 10y yield to 2025-01-14, then IBP/GSBP. See spread_history.py / pe_history.json."
+}
