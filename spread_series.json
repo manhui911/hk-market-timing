@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T02:20:07.840644+00:00",
+ "generated_at": "2027-01-01T03:06:07.122504+00:00",
  "definition": "spread_pp = 100/PE - HK 10Y government bond closing reference yield (percentage points). Teacher zones: entry >=7%, exit (sell equities/buy bonds) <=2%.",
  "latest_official": {
   "date": "2026-11-30",
@@ -29,8 +29,8 @@
    "yield_indicative_10y_pct": null,
    "yield_date": null,
    "spread_pp": null,
-   "hsi_close": 22723.81,
-   "hsi_close_date": "2026-12-30"
+   "hsi_close": 22773.48,
+   "hsi_close_date": "2026-12-31"
   }
  ],
  "adb_daily_crosscheck": {
@@ -43,17 +43,17 @@
   "diff_vs_hkma_pp": 0.06
  },
  "hsi_level_latest_yfinance": {
-  "date": "2026-12-30",
-  "close": 22723.81
+  "date": "2026-12-31",
+  "close": 22773.48
  },
  "december_memo_unofficial": {
   "label": "MEMO ONLY (unofficial): PE scaled by HSI level change since 2026-11-30 (earnings held constant). Official spread uses last month with both PE and HKMA yield; any newer PE-only month is pending HKMA yield publication and is not an official spread.",
   "hsi_latest": {
-   "date": "2026-12-30",
-   "close": 22723.81
+   "date": "2026-12-31",
+   "close": 22773.48
   },
-  "pe_scaled": 12.72,
-  "earnings_yield_scaled_pct": 7.8616,
+  "pe_scaled": 12.7478,
+  "earnings_yield_scaled_pct": 7.8445,
   "stooq_yield_latest": null,
   "spread_memo_pp": null
  },
@@ -1125,8 +1125,8 @@
    "yield_indicative_10y_pct": null,
    "yield_date": null,
    "spread_pp": null,
-   "hsi_close": 22723.81,
-   "hsi_close_date": "2026-12-30"
+   "hsi_close": 22773.48,
+   "hsi_close_date": "2026-12-31"
   }
  ],
  "yield_daily_series": [
@@ -5393,6 +5393,10 @@
   {
    "date": "2026-12-30",
    "close": 22723.81
+  },
+  {
+   "date": "2026-12-31",
+   "close": 22773.48
   }
  ],
  "hkma_api_crosscheck": {
