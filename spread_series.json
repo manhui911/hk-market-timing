@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T11:11:02.498507+00:00",
+ "generated_at": "2027-01-01T13:26:25.955072+00:00",
  "definition": "spread_pp = 100/PE - HK 10Y government bond closing reference yield (percentage points). Teacher zones: entry >=7%, exit (sell equities/buy bonds) <=2%.",
  "latest_official": {
   "date": "2026-11-30",
